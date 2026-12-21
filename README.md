@@ -23,7 +23,7 @@ The law decides the outcome. The game teaches everyone.
 
 Core loop: **PLAY THE SCENARIO → IDENTIFY THE ISSUE → FIND THE SOURCE → MAKE YOUR CASE → TEST THE RESPONSE → LEARN THE RULE.**
 
-See [CATCH_CICAN_GAME_CORE_V1.md](CATCH_CICAN_GAME_CORE_V1.md) for the locked game and product specification.
+See [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md) for the consolidated product vision, all approved improvements, architecture, curriculum, development roadmap and quality standards. Supporting specifications: [CATCH_CICAN_GAME_CORE_V1.md](CATCH_CICAN_GAME_CORE_V1.md), [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) and [GAME_VISUAL_DIRECTION_V1.md](GAME_VISUAL_DIRECTION_V1.md).
 
 ## Product areas
 
@@ -52,15 +52,20 @@ The approved Stage 1 direction is **Playful Travel Adventure**, with balanced hu
 
 See [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) for the visual design baseline.
 
-## Project stages
+## Master strategy and project stages
 
-1. Design baseline — locked.
-2. Core game and product architecture — locked in CATCH_CICAN_GAME_CORE_V1.
-3. Application interface and responsive implementation.
-4. Legal knowledge architecture and source register.
-5. Legal research, verification and scenario production.
-6. Search, learning progression and game implementation.
-7. Verification, accessibility, quality assurance and launch.
+The consolidated strategy is documented in [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md). It incorporates the complete game-first vision, long-form airport-law curriculum, high-fidelity safe airport reconstruction, casebook, law-versus-policy detector, evidence laboratory, adaptive learning, learning passport, multilingual foundations, offline strategy, legal change monitoring and quality controls.
+
+1. Technical foundation and first playable prototype.
+2. Faithful CICAN character and animation system.
+3. Dublin Airport public-facing world reconstruction.
+4. Complete Catch CICAN / Defend CICAN game mechanics.
+5. Legal knowledge infrastructure and evidence systems.
+6. Research and verify the full Dublin Airport curriculum.
+7. Learning intelligence, revision and mastery.
+8. Reliability, accessibility and production readiness.
+9. Final validation and release.
+10. Independently researched Shannon Airport expansion.
 
 ## Important notice
 
