@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 
 html = Path("index.html").read_text(encoding="utf-8")
+curriculum = Path("data/curriculum-foundations.v1.json").read_text(encoding="utf-8")
 required = [
     'id="airportSelect"', 'id="journeyRole"', 'id="chatTranscript"',
     'id="chatAnswers"', 'id="chatHint"', 'id="chatRestart"',
@@ -17,7 +18,7 @@ if missing:
     raise SystemExit("Homepage smoke check failed; missing: " + ", ".join(missing))
 if "const academyLesson=[" in html:
     raise SystemExit("Lesson content must live outside the homepage")
-if "No source, no verified legal conclusion." not in html:
+if "No source, no verified legal conclusion." not in curriculum:
     raise SystemExit("Evidence-first lesson takeaway missing")
 if "aria-live" not in html:
     raise SystemExit("Accessible live feedback region missing")
