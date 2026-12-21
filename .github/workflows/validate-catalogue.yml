@@ -3,6 +3,8 @@ name: Validate airport catalogue
 on:
   push:
     paths:
+      - "index.html"
+      - "scripts/smoke_homepage.py"
       - "data/airport-catalogue.v1.json"
       - "scripts/validate_catalogue.py"
       - ".github/workflows/validate-catalogue.yml"
@@ -25,3 +27,5 @@ jobs:
           python-version: "3.x"
       - name: Validate airport catalogue structure
         run: python scripts/validate_catalogue.py
+      - name: Smoke-test homepage learning interface
+        run: python scripts/smoke_homepage.py
