@@ -75,6 +75,17 @@ The consolidated strategy is documented in [MASTER_PRODUCT_STRATEGY_V1.md](MASTE
 9. Final validation and release.
 10. Independently researched Shannon Airport expansion.
 
+
+## Real-time 3D development
+
+The visual direction has moved from the earlier 2.5D browser prototype to a genuine Godot 4 real-time 3D third-person game. The existing browser prototype is retained as a legacy reference while the Godot project is developed separately.
+
+- [Godot 3D migration plan](GODOT_3D_MIGRATION_PLAN_V1.md)
+- [Godot project foundation](godot/README.md)
+- [Dublin Airport reconstruction source register](AIRPORT_RECONSTRUCTION_SOURCE_REGISTER_V1.md)
+
+The first Godot scene currently contains temporary geometry to establish the project, player-controller and interaction foundations. It is **not** a verified reconstruction of Dublin Airport and has not yet been run in the Godot editor. The first accurate environment target is the public Terminal 1 check-in hall. Every important layout feature must be supported by recorded evidence; estimates and unresolved details must remain labelled as such.
+
 ## Important notice
 
 CICAN Airport Law is an independent educational project. It is not an airport operator, airline, regulator, law firm or emergency service, and does not imply endorsement by any public body or airport. Game outcomes are educational simulations, not real legal rulings or individual legal advice. Follow current instructions from authorised airport personnel and emergency services.
