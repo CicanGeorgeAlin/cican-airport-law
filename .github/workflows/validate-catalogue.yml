@@ -6,6 +6,8 @@ on:
       - "index.html"
       - "scripts/smoke_homepage.py"
       - "data/airport-catalogue.v1.json"
+      - "data/curriculum-foundations.v1.json"
+      - "scripts/validate_curriculum.py"
       - "scripts/validate_catalogue.py"
       - ".github/workflows/validate-catalogue.yml"
   pull_request:
@@ -27,5 +29,7 @@ jobs:
           python-version: "3.x"
       - name: Validate airport catalogue structure
         run: python scripts/validate_catalogue.py
+      - name: Validate versioned curriculum structure
+        run: python scripts/validate_curriculum.py
       - name: Smoke-test homepage learning interface
         run: python scripts/smoke_homepage.py
