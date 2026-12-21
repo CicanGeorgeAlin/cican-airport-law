@@ -10,6 +10,12 @@ An independent, evidence-first airport-law learning application built around **C
 **Hosting target:** GitHub Pages  
 **Product direction:** Mobile-first web application, designed for installable PWA capability.
 
+## Play the prototype
+
+The first Stage 1 prototype is available from [the CICAN AIRPORT LAW app](./). It introduces the airport learning world, Catch CICAN and Defend CICAN role switching, a fictional evidence-first scenario, an evidence checklist and local progress saving.
+
+Prototype scenario content is deliberately not presented as verified Irish law. Legal conclusions will only be introduced after authoritative source verification and review.
+
 ## The whole application: CATCH CICAN
 
 CICAN AIRPORT LAW is a game-driven legal learning platform. People take on airport roles and encounter scenarios involving CICAN. They must use the actual applicable law, bye-laws and clearly labelled operational rules to decide what can lawfully be done. CICAN can challenge their arguments using the same sources.
@@ -48,7 +54,7 @@ See [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md) for the conso
 
 ## Design
 
-The approved Stage 1 direction is **Playful Travel Adventure**, with balanced humour and a colourful, friendly interface. The founder photograph is intended for both the homepage and a dedicated founder section; the authentic supplied photograph must be available before implementation.
+The approved Stage 1 direction is **Playful Travel Adventure**, with balanced humour and a colourful, friendly interface. The supplied founder portrait is used in the initial prototype; later character artwork will preserve the exact burgundy Lambretta outfit and visual identity.
 
 See [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) for the visual design baseline.
 
