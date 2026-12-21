@@ -10,12 +10,13 @@ required = [
     'id="chatAnswers"', 'id="chatHint"', 'id="chatRestart"',
     "function showLessonQuestion()", "function answerLesson(",
     "function finishLesson()", "function resetLesson()",
+    "function loadAcademyLesson()", "data/curriculum-foundations.v1.json",
 ]
 missing = [item for item in required if item not in html]
 if missing:
     raise SystemExit("Homepage smoke check failed; missing: " + ", ".join(missing))
-if html.count("{topic:") != 5:
-    raise SystemExit("Expected exactly five structured practice questions")
+if "const academyLesson=[" in html:
+    raise SystemExit("Lesson content must live outside the homepage")
 if "No source, no verified legal conclusion." not in html:
     raise SystemExit("Evidence-first lesson takeaway missing")
 if "aria-live" not in html:
@@ -33,4 +34,4 @@ parser.feed(html)
 duplicates = sorted({value for value in parser.values if parser.values.count(value) > 1})
 if duplicates:
     raise SystemExit("Duplicate HTML IDs: " + ", ".join(duplicates))
-print("Homepage smoke check passed: airport controls, five-question tutor, hint/restart, live feedback and unique IDs.")
+print("Homepage smoke check passed: airport controls, external curriculum loader, hint/restart, live feedback and unique IDs.")
