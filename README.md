@@ -3,54 +3,67 @@
 **KNOW BEFORE YOU FLY.**  
 **LESS STRESS. MORE KNOWLEDGE.**
 
-An independent, evidence-first educational application helping passengers understand the laws, bye-laws, regulations, airport policies and practical requirements relevant to Irish airports.
+An independent, evidence-first airport-law learning application built around **CATCH CICAN — THE AIRPORT LAW CHALLENGE**.
 
 **Founder:** CICAN GEORGE ALIN  
 **Initial airports:** Dublin Airport and Shannon Airport  
 **Hosting target:** GitHub Pages  
 **Product direction:** Mobile-first web application, designed for installable PWA capability.
 
-## Mission
+## The whole application: CATCH CICAN
 
-Make Irish airport rules understandable, searchable and less intimidating. Give passengers clear explanations, practical examples and direct links to authoritative sources.
+CICAN AIRPORT LAW is a game-driven legal learning platform. People take on airport roles and encounter scenarios involving CICAN. They must use the actual applicable law, bye-laws and clearly labelled operational rules to decide what can lawfully be done. CICAN can challenge their arguments using the same sources.
+
+The goal is two things at once:
+
+1. **Catch CICAN:** establish a correct, evidence-supported legal basis for an action or intervention.
+2. **Learn the law:** help passengers, airport staff, security personnel and other learners understand the rules, powers, responsibilities, limits and exceptions.
+
+The law decides the outcome. The game teaches everyone.
+
+Core loop: **PLAY THE SCENARIO → IDENTIFY THE ISSUE → FIND THE SOURCE → MAKE YOUR CASE → TEST THE RESPONSE → LEARN THE RULE.**
+
+See [CATCH_CICAN_GAME_CORE_V1.md](CATCH_CICAN_GAME_CORE_V1.md) for the locked game and product specification.
+
+## Product areas
+
+- Catch CICAN — scenario challenges
+- Know the Law — searchable legal knowledge connected to scenarios
+- Can I Bring It? — baggage and item scenarios with verified rule categories
+- Airport Survival School — structured learning and quick challenges
+- Ask Airport Law — questions linked to evidence and scenarios
+- Sources & Legislation — transparent legal-source register
+- My Learning — progress and topics to revisit
 
 ## Core principles
 
 - Find and verify authoritative sources.
 - Quote legal text accurately and link to the exact provision.
 - Explain the meaning in accessible everyday language.
-- Separate legislation and bye-laws from airport policies, airline conditions and general guidance.
+- Separate legislation, bye-laws, EU regulations, airport/operator policies, airline conditions and general guidance.
 - Clearly identify airport applicability, legal status, amendments and verification dates.
-- Never invent legal rules, quotations, citations or exceptions.
-- Make the experience welcoming, playful and reassuring without compromising legal clarity or safety.
-
-## Initial experience
-
-- Know the Law
-- Can I Bring It?
-- Airport Survival School
-- Ask Airport Law
-- Sources & Legislation
-- Dublin and Shannon airport selection
+- Never invent legal rules, quotations, citations, powers or exceptions.
+- Reward accurate reasoning, not confidence, aggression or assumed authority.
+- Make the experience welcoming and playful without compromising legal clarity, safety or accessibility.
 
 ## Design
 
 The approved Stage 1 direction is **Playful Travel Adventure**, with balanced humour and a colourful, friendly interface. The founder photograph is intended for both the homepage and a dedicated founder section; the authentic supplied photograph must be available before implementation.
 
-See [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) for the locked design specification.
+See [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) for the visual design baseline.
 
 ## Project stages
 
 1. Design baseline — locked.
-2. Application interface and responsive implementation.
-3. Legal knowledge architecture.
-4. Legal research and source collection.
-5. Search engine.
-6. Education and gamification.
-7. Verification, quality assurance and launch.
+2. Core game and product architecture — locked in CATCH_CICAN_GAME_CORE_V1.
+3. Application interface and responsive implementation.
+4. Legal knowledge architecture and source register.
+5. Legal research, verification and scenario production.
+6. Search, learning progression and game implementation.
+7. Verification, accessibility, quality assurance and launch.
 
 ## Important notice
 
-CICAN Airport Law is an independent educational project. It is not an airport operator, airline, regulator, law firm or emergency service, and does not imply endorsement by any public body or airport. Educational explanations do not replace professional advice or instructions from authorised airport personnel.
+CICAN Airport Law is an independent educational project. It is not an airport operator, airline, regulator, law firm or emergency service, and does not imply endorsement by any public body or airport. Game outcomes are educational simulations, not real legal rulings or individual legal advice. Follow current instructions from authorised airport personnel and emergency services.
 
 Legal and operational requirements can change. Users should consult the linked official source and follow current instructions from relevant authorities.
