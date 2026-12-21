@@ -29,7 +29,7 @@ The law decides the outcome. The game teaches everyone.
 
 Core loop: **PLAY THE SCENARIO → IDENTIFY THE ISSUE → FIND THE SOURCE → MAKE YOUR CASE → TEST THE RESPONSE → LEARN THE RULE.**
 
-See [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md) for the consolidated product vision, all approved improvements, architecture, curriculum, development roadmap and quality standards. Supporting specifications: [CATCH_CICAN_GAME_CORE_V1.md](CATCH_CICAN_GAME_CORE_V1.md), [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) and [GAME_VISUAL_DIRECTION_V1.md](GAME_VISUAL_DIRECTION_V1.md).
+See [FINAL_PRODUCT_DIRECTION_V1.md](FINAL_PRODUCT_DIRECTION_V1.md) for the locked product direction and first vertical-slice milestone. It is the controlling delivery plan. [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md) remains the wider product vision and reference. Supporting specifications: [CATCH_CICAN_GAME_CORE_V1.md](CATCH_CICAN_GAME_CORE_V1.md), [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) and [GAME_VISUAL_DIRECTION_V1.md](GAME_VISUAL_DIRECTION_V1.md).
 
 ## Product areas
 
@@ -52,9 +52,11 @@ See [MASTER_PRODUCT_STRATEGY_V1.md](MASTER_PRODUCT_STRATEGY_V1.md) for the conso
 - Reward accurate reasoning, not confidence, aggression or assumed authority.
 - Make the experience welcoming and playful without compromising legal clarity, safety or accessibility.
 
-## Design
+## Final product direction
 
-The approved Stage 1 direction is **Playful Travel Adventure**, with balanced humour and a colourful, friendly interface. The supplied founder portrait is used in the initial prototype; later character artwork will preserve the exact burgundy Lambretta outfit and visual identity.
+The locked direction is one coherent, walkable airport-law learning game. The first release target is a complete, evidence-grounded learning journey in Dublin Airport Terminal 1 public passenger areas. We will finish and validate that vertical slice before expanding the airport. See [FINAL_PRODUCT_DIRECTION_V1.md](FINAL_PRODUCT_DIRECTION_V1.md).
+
+The visual tone remains welcoming and playful, but legal accuracy, accessibility and evidence take priority. The supplied founder portrait is the reference for CICAN's likeness and exact burgundy Lambretta outfit.
 
 See [DESIGN_BASELINE_V1.md](DESIGN_BASELINE_V1.md) for the visual design baseline.
 
