@@ -1,0 +1,179 @@
+{
+  "schema_version": "1.0.0",
+  "project": "CICAN AIRPORT LAW",
+  "catalogue_status": "initial_seed_not_global_coverage",
+  "last_reviewed": "2026-12-21",
+  "legal_notice": "Catalogue entries and source leads do not mean an airport or legal topic is verified or ready for legal instruction.",
+  "legal_layers": [
+    {
+      "id": "international",
+      "label": "International framework",
+      "description": "Treaties, conventions, ICAO standards and recommended practices; classify legal character and State implementation."
+    },
+    {
+      "id": "regional",
+      "label": "Regional framework",
+      "description": "Regional instruments such as applicable European Union law, with scope and implementation recorded."
+    },
+    {
+      "id": "national",
+      "label": "National framework",
+      "description": "Constitutional context, Acts, regulations, statutory instruments and national authorities."
+    },
+    {
+      "id": "airport",
+      "label": "Airport-specific framework",
+      "description": "Airport bye-laws, local statutory instruments, lawful directions and operator rules; do not transfer between airports."
+    },
+    {
+      "id": "operational",
+      "label": "Current operational information",
+      "description": "Time-sensitive procedures and facilities, explicitly distinguished from law and date-checked."
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "IE",
+      "name": "Ireland",
+      "scope": "Republic of Ireland",
+      "status": "researching",
+      "regional_pack_ids": [
+        "EU"
+      ],
+      "national_pack_id": "IE-CORE"
+    }
+  ],
+  "regional_packs": [
+    {
+      "id": "EU",
+      "name": "European Union",
+      "status": "researching",
+      "note": "Applicability is instrument-specific; do not assume every EU measure applies to every topic or person."
+    }
+  ],
+  "country_packs": [
+    {
+      "id": "IE-CORE",
+      "jurisdiction_id": "IE",
+      "name": "Republic of Ireland — national airport-law framework",
+      "status": "researching",
+      "topics": [
+        "aviation",
+        "airport-governance",
+        "passenger-rights",
+        "security",
+        "customs",
+        "immigration",
+        "policing",
+        "equality",
+        "accessibility",
+        "data-protection",
+        "consumer-rights"
+      ]
+    }
+  ],
+  "airports": [
+    {
+      "id": "IE-DUB",
+      "official_name": "Dublin Airport",
+      "iata": "DUB",
+      "icao": "EIDW",
+      "country_code": "IE",
+      "jurisdiction_id": "IE",
+      "location": "County Dublin, Republic of Ireland",
+      "operator_or_authority": "Dublin Airport Authority plc (operator details and statutory role to be reviewed against current official sources)",
+      "profile_status": "researching",
+      "release_role": "first_full_airport_profile",
+      "airport_specific_sources": [
+        {
+          "id": "IE-DUB-BYE-LAWS-2014",
+          "title": "Airport Bye-Laws 2014",
+          "instrument": "S.I. No. 618/2014",
+          "issuer": "Irish statutory instrument",
+          "url": "https://www.irishstatutebook.ie/eli/2014/si/618/made/en/print",
+          "source_type": "airport_bye_laws",
+          "verification_status": "source_lead_only",
+          "notes": "Confirm current status, amendments, provisions and airport scope before teaching."
+        }
+      ],
+      "official_domains": [
+        "https://www.dublinairport.com/"
+      ],
+      "coverage": {
+        "international": "not_audited",
+        "regional": "researching",
+        "national": "researching",
+        "airport_specific": "source_lead_only",
+        "operational": "not_audited"
+      },
+      "last_legal_review": null,
+      "open_gaps": [
+        "Complete national and EU applicability mapping",
+        "Verify current consolidated and amended status of airport bye-laws",
+        "Identify current official authorities and operational sources",
+        "Build reviewed lessons and scenario evidence"
+      ]
+    },
+    {
+      "id": "IE-SNN",
+      "official_name": "Shannon Airport",
+      "iata": "SNN",
+      "icao": "EINN",
+      "country_code": "IE",
+      "jurisdiction_id": "IE",
+      "location": "County Clare, Republic of Ireland",
+      "operator_or_authority": "Shannon Airport Group (current statutory/operator roles to be reviewed against official sources)",
+      "profile_status": "researching",
+      "release_role": "second_full_airport_profile",
+      "airport_specific_sources": [
+        {
+          "id": "IE-SNN-BYE-LAWS-2015",
+          "title": "Shannon Airport Bye-Laws 2015",
+          "instrument": "S.I. No. 69/2015",
+          "issuer": "Irish statutory instrument",
+          "url": "https://www.irishstatutebook.ie/eli/2015/si/69/made/en/print",
+          "source_type": "airport_bye_laws",
+          "verification_status": "source_lead_only",
+          "notes": "Confirm current status, amendments, provisions and airport scope before teaching."
+        }
+      ],
+      "official_domains": [
+        "https://www.shannonairport.ie/"
+      ],
+      "coverage": {
+        "international": "not_audited",
+        "regional": "researching",
+        "national": "researching",
+        "airport_specific": "source_lead_only",
+        "operational": "not_audited"
+      },
+      "last_legal_review": null,
+      "open_gaps": [
+        "Complete national and EU applicability mapping",
+        "Verify current consolidated and amended status of Shannon bye-laws",
+        "Identify current official authorities and operational sources",
+        "Build reviewed lessons and scenario evidence"
+      ]
+    }
+  ],
+  "availability_states": [
+    "catalogue_only",
+    "researching",
+    "sources_collected",
+    "legal_review",
+    "learning_beta",
+    "verified_learning_profile",
+    "review_overdue",
+    "paused"
+  ],
+  "acceptance_gates": [
+    "Airport identity, jurisdiction, operator and relevant authorities confirmed",
+    "Applicable international and regional instruments mapped",
+    "National legal framework reviewed for relevance",
+    "Airport-specific legal instruments and official rules independently checked",
+    "Operational information sourced, dated and separated from law",
+    "Every published legal lesson cites exact current primary provisions",
+    "Scenarios, assessments and source dependencies reviewed",
+    "Accessibility, privacy, security and functional checks passed"
+  ]
+}
