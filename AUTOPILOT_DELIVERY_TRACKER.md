@@ -42,9 +42,9 @@ Overall completion is weighted by deliverables, not time spent or documents writ
 
 ## Current measured progress
 
-**Overall: 7% (provisional).**
+**Overall: 8% (provisional).**
 
-This recognises the completed strategy and baseline architecture plus the airport selector, journey-context controls and a five-question deterministic practice lesson with answer explanations, hints, restart and session-only score. It does not award credit for a full conversational tutor, complete legal research, verified airport profiles or certificate system.
+This recognises the completed strategy and baseline architecture plus the airport selector, journey-context controls and a five-question deterministic practice lesson, now driven by a separately versioned curriculum data file with answer explanations, hints, restart and session-only score. The first data-driven curriculum slice earns a further 1% because content is now separated from interface code and structurally validated in CI. It does not award credit for a full conversational tutor, complete legal research, verified airport profiles or certificate system.
 
 ## Deployment and quality checks
 
@@ -61,6 +61,14 @@ Record for every continuation:
 
 The first public-quality Ireland release (Dublin plus Shannon, with a defined and reviewed legal curriculum) is provisionally estimated at **8–16 weeks of focused iterative development**, assuming primary-source access and timely qualified legal review. This is a planning range, not a promise. A broad international academy covering airports worldwide is an ongoing multi-year expansion; it has no honest fixed completion date until the airport and source universe is defined.
 
+## Latest continuation — versioned curriculum
+
+- Moved the five source-reasoning questions into `data/curriculum-foundations.v1.json`, each with a stable ID, version, learning objective, evidence class, jurisdiction applicability and explicit non-legal-conclusion status.
+- Homepage now loads the lesson data at runtime and displays a clear retry-oriented failure state if the data file cannot be loaded; it does not silently invent fallback legal content.
+- Added `scripts/validate_curriculum.py` to check required metadata, unique IDs, answer structure and exactly one correct answer per question.
+- CI workflow now runs curriculum validation alongside catalogue validation and homepage smoke checks when curriculum files change.
+- Structural checks are recorded separately from browser testing, legal review and deployment confirmation.
+
 ## Next implementation task
 
-Verify the CI workflow through a confirmed Actions run; then add browser-level mobile/accessibility checks and move the lesson content into a separately versioned curriculum data file.
+Confirm a successful Actions run and live deployment; then add browser-level mobile/accessibility checks and begin the source registry review for the Irish legal foundation.
