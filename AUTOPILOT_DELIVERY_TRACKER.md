@@ -16,7 +16,7 @@ Overall completion is weighted by deliverables, not time spent or documents writ
 | 0. Repository audit and global architecture | 4% | Existing app/assets audited; V6 adopted; data model and baseline documented | Complete |
 | 1. Brand, logo and visual system | 6% | Approved master logo, favicon/app icon, design tokens and responsive visual checks | Not started |
 | 2. Global airport catalogue and jurisdiction resolver | 7% | Structured airport/country/regional data, journey context and truthful coverage states | In progress — initial selector connected |
-| 3. Conversational chat application | 10% | Accessible mobile-first chat, deterministic conversation engine and airport selection | In progress — first guided dialogue live in code |
+| 3. Conversational chat application | 10% | Accessible mobile-first chat, deterministic conversation engine and airport selection | In progress — five-question guided lesson, feedback, hints and restart implemented |
 | 4. Legal source registry and provenance | 10% | Source records, exact provisions, scope, lifecycle, review and dependency tracking | In progress |
 | 5. Republic of Ireland shared legal foundation | 10% | Reviewed national and applicable EU source packs across defined topics | Not started |
 | 6. Dublin Airport learning profile | 10% | Airport-specific sources, lessons, scenarios and acceptance review | Not started |
@@ -37,13 +37,14 @@ Overall completion is weighted by deliverables, not time spent or documents writ
 - Initial legal-source metadata contract created.
 - No current legal lesson is promoted to verified by this baseline work.
 - Homepage now includes an airport selector populated from the structured catalogue, departure/arrival/transit/learning context, visible research-stage coverage status and a first deterministic two-step CICAN dialogue.
-- Added a Python catalogue integrity validator and a GitHub Actions workflow for catalogue changes. The workflow run has not yet been confirmed; structural checks were also independently exercised against the current JSON content in the development session.
+- Added a Python catalogue integrity validator and a homepage smoke-test script; updated the GitHub Actions workflow to run both when relevant files change. A successful Actions run has not yet been returned by the connected GitHub integration, so CI remains unconfirmed.
+- Expanded the initial dialogue into five sequential source-reasoning questions covering source classification, geographic scope, currency, multi-jurisdiction journeys and defensible evidence records. Added hints, answer explanations, restart and a session-only practice score. No airport-specific legal conclusion is taught as verified.
 
 ## Current measured progress
 
-**Overall: 5% (provisional).**
+**Overall: 7% (provisional).**
 
-This recognises the completed strategy and baseline architecture plus the first implemented airport selector, journey-context controls and deterministic guided dialogue. It does not award credit for a full conversational tutor, complete legal research, verified airport profiles or certificate system.
+This recognises the completed strategy and baseline architecture plus the airport selector, journey-context controls and a five-question deterministic practice lesson with answer explanations, hints, restart and session-only score. It does not award credit for a full conversational tutor, complete legal research, verified airport profiles or certificate system.
 
 ## Deployment and quality checks
 
@@ -62,4 +63,4 @@ The first public-quality Ireland release (Dublin plus Shannon, with a defined an
 
 ## Next implementation task
 
-Expand the deterministic conversation engine into reusable lessons and case flows; then verify the catalogue CI workflow and add browser-level mobile/accessibility checks.
+Verify the CI workflow through a confirmed Actions run; then add browser-level mobile/accessibility checks and move the lesson content into a separately versioned curriculum data file.
