@@ -1,0 +1,164 @@
+{
+  "schema_version": "1.0.0",
+  "curriculum_id": "CICAN-FOUNDATIONS-SOURCE-REASONING",
+  "title": "Airport law foundations: source reasoning",
+  "status": "practice_beta",
+  "notice": "These questions teach evidence-handling methods only. They do not state verified airport-specific legal conclusions.",
+  "lessons": [
+    {
+      "topic": "Classify the claim",
+      "question": "A traveller says an airline cabin-bag size limit must be Irish legislation. What should you do first?",
+      "hint": "Identify who issued the condition and find the actual document.",
+      "answers": [
+        [
+          "Ask for the source and identify what kind of document it is.",
+          1,
+          "Good investigation. A label supplied by a speaker is not proof; identify the source."
+        ],
+        [
+          "Agree: every airline condition is automatically a law.",
+          0,
+          "An airline condition is not automatically legislation."
+        ],
+        [
+          "Say airlines can never set baggage conditions.",
+          0,
+          "That goes too far. Identify the condition and distinguish it from legislation."
+        ]
+      ],
+      "point": "Start with the source, not the label.",
+      "id": "FOUNDATIONS-001",
+      "version": "1.0.0",
+      "evidence_class": "general_reasoning_only",
+      "jurisdiction_applicability": [
+        "global_learning_method"
+      ],
+      "source_status": "no_legal_conclusion",
+      "learning_objective": "Start with the source, not the label."
+    },
+    {
+      "topic": "Check the scope",
+      "question": "You find a real airport bye-law. Can you assume it applies at every airport in the country?",
+      "hint": "Check the instrument’s definitions, geographical scope and named airport.",
+      "answers": [
+        [
+          "No. Check the instrument’s territorial and subject-matter scope.",
+          1,
+          "Exactly. Airport-specific rules must not be transferred without evidence."
+        ],
+        [
+          "Yes. All airport bye-laws apply nationwide.",
+          0,
+          "A bye-law may be limited to a particular airport or area."
+        ],
+        [
+          "Yes, if the airports share an operator.",
+          0,
+          "A shared operator does not prove that the same bye-law applies."
+        ]
+      ],
+      "point": "Never transfer a local rule without checking its scope.",
+      "id": "FOUNDATIONS-002",
+      "version": "1.0.0",
+      "evidence_class": "general_reasoning_only",
+      "jurisdiction_applicability": [
+        "global_learning_method"
+      ],
+      "source_status": "no_legal_conclusion",
+      "learning_objective": "Never transfer a local rule without checking its scope."
+    },
+    {
+      "topic": "Check whether it is current",
+      "question": "An old screenshot conflicts with the airport’s current official information. What is the sound next step?",
+      "hint": "Check the current official channel and record when you checked it.",
+      "answers": [
+        [
+          "Check current official information and note the date.",
+          1,
+          "Correct. A screenshot may show an earlier situation, not the current one."
+        ],
+        [
+          "Use the screenshot because it is saved.",
+          0,
+          "Saved information can become outdated."
+        ],
+        [
+          "Choose whichever version sounds more convenient.",
+          0,
+          "Resolve conflicts through current authoritative information."
+        ]
+      ],
+      "point": "Record the source, date and current status.",
+      "id": "FOUNDATIONS-003",
+      "version": "1.0.0",
+      "evidence_class": "general_reasoning_only",
+      "jurisdiction_applicability": [
+        "global_learning_method"
+      ],
+      "source_status": "no_legal_conclusion",
+      "learning_objective": "Record the source, date and current status."
+    },
+    {
+      "topic": "Separate journey jurisdictions",
+      "question": "A passenger departs Dublin, connects abroad and arrives in a third country. Is one airport’s local rulebook enough?",
+      "hint": "Map departure, transit and arrival contexts separately.",
+      "answers": [
+        [
+          "No. Map each relevant airport and jurisdiction.",
+          1,
+          "Well reasoned. Identify which framework applies to each part of the journey."
+        ],
+        [
+          "Yes. Departure airport rules govern the whole journey.",
+          0,
+          "Local airport rules do not automatically travel with the passenger."
+        ],
+        [
+          "Yes. International rules replace all national rules.",
+          0,
+          "International frameworks do not simply erase national or airport-specific law."
+        ]
+      ],
+      "point": "Map the journey before explaining the rules.",
+      "id": "FOUNDATIONS-004",
+      "version": "1.0.0",
+      "evidence_class": "general_reasoning_only",
+      "jurisdiction_applicability": [
+        "global_learning_method"
+      ],
+      "source_status": "no_legal_conclusion",
+      "learning_objective": "Map the journey before explaining the rules."
+    },
+    {
+      "topic": "Build a defensible explanation",
+      "question": "What should a published legal learning answer record?",
+      "hint": "Think exact instrument, provision, scope, status, date and facts.",
+      "answers": [
+        [
+          "Exact source, provision, scope, status, checked date and relevant facts.",
+          1,
+          "That is the evidence-first approach: traceable and reviewable."
+        ],
+        [
+          "A search snippet and confident summary.",
+          0,
+          "A snippet is not enough to verify a legal conclusion."
+        ],
+        [
+          "A social post repeating what someone heard.",
+          0,
+          "Trace the claim to an authoritative source."
+        ]
+      ],
+      "point": "No source, no verified legal conclusion.",
+      "id": "FOUNDATIONS-005",
+      "version": "1.0.0",
+      "evidence_class": "general_reasoning_only",
+      "jurisdiction_applicability": [
+        "global_learning_method"
+      ],
+      "source_status": "no_legal_conclusion",
+      "learning_objective": "No source, no verified legal conclusion."
+    }
+  ]
+}
