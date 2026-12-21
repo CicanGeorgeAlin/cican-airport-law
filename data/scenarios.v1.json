@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "status": "prototype-learning-content-not-legal-advice",
+  "scenarios": [
+    {
+      "id": "DUB-CI-001",
+      "title": "The check-in confusion",
+      "airport": "Dublin Airport",
+      "location": "Check-in",
+      "difficulty": "beginner",
+      "characters": [
+        "CICAN",
+        "Airport staff member"
+      ],
+      "prompt": "A staff member asks a passenger to wait while a check-in issue is checked. What should you establish first?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "The staff member is always legally right."
+        },
+        {
+          "id": "B",
+          "text": "The person's role, reason for the instruction, applicable source and relevant facts."
+        },
+        {
+          "id": "C",
+          "text": "The passenger should ignore the instruction until shown a law book."
+        }
+      ],
+      "bestReasoning": "B",
+      "learning": "Establish facts, role and source. Employment at an airport does not automatically confer every legal power; equally, do not advise ignoring an instruction while a matter is clarified.",
+      "legalStatus": "general-learning-principle; no specific legal conclusion asserted"
+    },
+    {
+      "id": "GEN-EV-002",
+      "title": "The old screenshot",
+      "airport": "General airport learning",
+      "location": "Information desk",
+      "difficulty": "beginner",
+      "characters": [
+        "CICAN",
+        "Passenger"
+      ],
+      "prompt": "A saved screenshot conflicts with current airport and airline information. What should you do?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Trust the screenshot because it is saved."
+        },
+        {
+          "id": "B",
+          "text": "Check current official airport information and current airline instructions."
+        },
+        {
+          "id": "C",
+          "text": "Ask a random passenger to decide."
+        }
+      ],
+      "bestReasoning": "B",
+      "learning": "A screenshot is evidence of what was displayed at a particular time, not proof of current conditions.",
+      "legalStatus": "general-learning-principle; no specific legal conclusion asserted"
+    },
+    {
+      "id": "GEN-BAG-003",
+      "title": "The baggage rumour",
+      "airport": "General airport learning",
+      "location": "Baggage reclaim",
+      "difficulty": "beginner",
+      "characters": [
+        "CICAN",
+        "Passenger"
+      ],
+      "prompt": "A passenger says every airline cabin-bag limit is Irish legislation. What is the careful response?",
+      "choices": [
+        {
+          "id": "A",
+          "text": "Every airline baggage limit is legislation."
+        },
+        {
+          "id": "B",
+          "text": "Not automatically. Identify airline conditions separately from legislation and security rules."
+        },
+        {
+          "id": "C",
+          "text": "Airlines can never set baggage conditions."
+        }
+      ],
+      "bestReasoning": "B",
+      "learning": "Keep airline conditions, legislation and security requirements in separate categories; verify the current source and its applicability.",
+      "legalStatus": "general-learning-principle; no specific legal conclusion asserted"
+    }
+  ]
+}
