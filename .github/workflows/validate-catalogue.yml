@@ -12,6 +12,10 @@ on:
       - ".github/workflows/validate-catalogue.yml"
   pull_request:
     paths:
+      - "data/curriculum-foundations.v1.json"
+      - "scripts/validate_curriculum.py"
+      - "scripts/smoke_homepage.py"
+      - "index.html"
       - "data/airport-catalogue.v1.json"
       - "scripts/validate_catalogue.py"
       - ".github/workflows/validate-catalogue.yml"
