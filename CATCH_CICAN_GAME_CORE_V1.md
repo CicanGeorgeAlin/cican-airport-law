@@ -27,7 +27,25 @@ Every scenario must serve both sides:
 
 The game must not assume CICAN is always right or that an official is always right. The evidence and applicable rule determine the outcome.
 
-## 3. Player roles
+## 3. CICAN character and personality
+
+CICAN is the recurring central character: confident, quick-thinking, composed, observant, sociable, humorous and well-informed. He enjoys teaching people what they may not know, including airport professionals, by calmly pointing them towards the relevant source.
+
+His style is **calm confidence, sharp wit and cheerful mischief**. He is assertive about rights and careful about evidence. He does not need to shout, threaten, obstruct or humiliate anyone. When a claim is wrong, he challenges the claim rather than attacking the person. When an instruction is legally valid, he recognises it and responds appropriately.
+
+CICAN is not infallible. Some scenarios should reveal that his interpretation is incomplete or wrong, and he should be able to learn. The player should never win simply because the character is confident.
+
+Voice examples:
+- “Interesting claim. Which section are we relying on?”
+- “I do love a rule. Especially when we can actually find it.”
+- “Objection, your boarding pass! Let's check the source.”
+- “A confident answer is lovely. An accurate citation is even lovelier.”
+- “Plot twist: the rule has an exception.”
+- “No drama at the terminal. Just facts, please.”
+
+Sarcasm may target confusing bureaucracy, weak arguments and absurd airport situations. It must not target vulnerable people, inexperienced learners, emergencies, disability, discrimination or safety incidents.
+
+## 4. Player roles
 
 Role selection can include:
 
@@ -40,7 +58,7 @@ Role selection can include:
 
 Role descriptions must not imply that every person in a role has powers reserved to another role. A staff member's employment does not itself confer police powers.
 
-## 4. Airport scenario environments
+## 5. Airport scenario environments
 
 Initial airport coverage:
 
@@ -60,7 +78,7 @@ Scenario areas may include:
 
 Every scenario must clearly identify the airport, area, facts, time-sensitive assumptions and relevant source jurisdiction. Airport-specific rules must not be generalised to the other airport.
 
-## 5. Scenario challenge types
+## 6. Scenario challenge types
 
 Examples of scenario categories:
 
@@ -77,7 +95,7 @@ Examples of scenario categories:
 
 Physical violence, stabbing or attacks are never gameplay rewards, tactics or ordinary challenge mechanics. Serious violence and emergencies are handled as safety-focused legal education, with immediate deference to emergency services and authorised personnel.
 
-## 6. Required legal argument structure
+## 7. Required legal argument structure
 
 When a player proposes an intervention or restriction, the game should ask:
 
@@ -94,7 +112,7 @@ The opposing player can respond with the relevant text, source, interpretation a
 
 Do not award success merely for naming a law. The player must connect the correct provision to the facts and the authority of the person acting.
 
-## 7. Legal source hierarchy and labels
+## 8. Legal source hierarchy and labels
 
 Keep distinct categories visibly separate:
 
@@ -121,7 +139,7 @@ Each legal argument must show, where applicable:
 
 If a source or legal proposition is not verified, mark it as unverified and do not score it as a definitive legal answer.
 
-## 8. Fair scoring and outcomes
+## 9. Fair scoring and outcomes
 
 Score legal reasoning, not confidence, authority, aggression or speed alone.
 
@@ -148,7 +166,25 @@ Possible outcomes:
 
 Do not present a simulated result as a real legal ruling or a substitute for professional advice.
 
-## 9. Learning modes
+## 10. Replayability and learning rewards
+
+The game should feel delightful to return to. Engagement must come from curiosity, humour, variety, mastery and satisfying explanations — not pressure or manipulative mechanics.
+
+- Short scenarios with clear beginnings, meaningful choices and satisfying conclusions.
+- Rotating scenario themes and airport-specific collections.
+- Role reversals: replay a situation from the passenger and airport-side perspectives.
+- Quick rounds and deeper source-investigation challenges.
+- XP, badges, achievements and visible mastery of legal topics.
+- “Spot the exception”, “find the missing authority” and “which source actually applies?” challenge types.
+- Friendly reactions and witty feedback for correct, partly correct and incorrect answers.
+- A rematch or guided retry after mistakes, without shaming the player.
+- Gentle progress tracking and optional streaks, with no punishment for taking a break.
+- Rewards for accurate citations, fair reasoning, source-checking and recognising when more facts are needed.
+- Each completed round should leave the player with one memorable takeaway and a link to the source.
+
+No countdown should pressure a real-world legal or safety decision. Speed can be used in fictional knowledge rounds only where it does not distort legal accuracy.
+
+## 11. Learning modes
 
 ### Catch CICAN
 The player takes an airport role and must identify a lawful, evidence-supported response to CICAN's conduct.
@@ -165,7 +201,7 @@ Short, accessible scenarios for passengers and people with limited time.
 ### Staff and Professional Practice
 More detailed scenarios for airport personnel and other professional learners. Do not claim formal accreditation unless a separately verified accreditation is obtained.
 
-## 10. Application architecture
+## 12. Application architecture
 
 The whole application should be organised around the game:
 
@@ -180,7 +216,7 @@ The whole application should be organised around the game:
 
 Every legal topic should connect back to one or more scenarios where possible. Every scenario should connect to its supporting legal source records.
 
-## 11. Safety, integrity and boundaries
+## 13. Safety, integrity and boundaries
 
 - Never fabricate legal powers, offences, citations, quotations, exceptions or airport restrictions.
 - Never imply that a player can physically detain, search, arrest or use force unless the relevant role, legal basis and conditions are accurately established.
@@ -192,13 +228,13 @@ Every legal topic should connect back to one or more scenarios where possible. E
 - Avoid implying official endorsement by airports, airlines, Gardaí, regulators or government bodies.
 - Respect privacy; do not collect real incident details or sensitive personal data unnecessarily.
 
-## 12. Design and accessibility
+## 14. Design and accessibility
 
-Retain the approved Playful Travel Adventure design: colourful, friendly, balanced humour and clear airport-inspired visual language. The legal evidence panel must be calm, readable and precise even when the scenario is playful.
+Retain the approved Playful Travel Adventure design: vibrant colour, friendly airport motifs, clever humour and energetic but restrained motion. The legal evidence panel must be calm, readable and precise even when the scenario is playful.
 
 Support mobile-first layouts, keyboard operation, screen readers, visible focus, readable contrast, reduced motion and low-bandwidth use. Do not use colour or emoji as the sole indicator of meaning.
 
-## 13. Content and quality gates
+## 15. Content and quality gates
 
 A scenario cannot be published as a verified legal challenge until:
 
@@ -213,7 +249,7 @@ A scenario cannot be published as a verified legal challenge until:
 
 Keep a coverage register of drafted, researched, verified, reviewed and published scenarios. Do not claim comprehensive coverage without evidence.
 
-## 14. Locked product decision
+## 16. Locked product decision
 
 CATCH CICAN — THE AIRPORT LAW CHALLENGE is the central product identity and learning engine of CICAN AIRPORT LAW. The application is built around the dual purpose of challenging CICAN lawfully and teaching every participant the rules that govern Irish airports.
 
