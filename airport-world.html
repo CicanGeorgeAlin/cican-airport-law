@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10152f">
+<title>CICAN AIRPORT LAW — Dublin Airport World</title>
+<style>
+:root{--navy:#10152f;--cream:#fff8e9;--purple:#7957e8;--yellow:#ffdc55;--teal:#5cddd0;--coral:#ff7880}
+*{box-sizing:border-box}body{margin:0;background:var(--navy);color:var(--cream);font:16px/1.45 system-ui,sans-serif}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px clamp(14px,4vw,36px);border-bottom:1px solid #343b5d}
+.brand{font-weight:950;letter-spacing:.13em}.brand b{color:var(--yellow)}a,button{font:inherit}a{color:var(--yellow)}.wrap{max-width:1280px;margin:auto;padding:20px}
+.intro{display:flex;justify-content:space-between;gap:20px;align-items:end;flex-wrap:wrap}.eyebrow{font-size:.75rem;letter-spacing:.14em;font-weight:900;color:var(--teal)}h1{font-size:clamp(2rem,5vw,4rem);line-height:1;margin:.35em 0}p{max-width:70ch}.status{border:1px solid #626b8e;border-radius:30px;padding:7px 12px;color:var(--yellow);font-size:.8rem}
+.world{position:relative;margin:22px 0;border:1px solid #3b456e;border-radius:26px;overflow:hidden;background:linear-gradient(#a7e8e4 0 42%,#c7e9d8 42% 100%);box-shadow:0 24px 70px #05081788}
+svg{display:block;width:100%;height:auto;min-height:320px}.hot{cursor:pointer;outline:none}.hot .hit{fill:#fff;fill-opacity:.001;stroke:transparent;stroke-width:4}.hot:hover .hit,.hot:focus .hit,.hot.selected .hit{stroke:#ffdc55;stroke-dasharray:10 7;fill:#ffdc55;fill-opacity:.1}
+.info{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;background:#fff8e9;color:#11152d;padding:18px 20px}.info h2{margin:0 0 5px}.info p{margin:0}.tag{display:inline-block;background:#e8e1ff;color:#4025a5;border-radius:20px;padding:5px 9px;font-size:.75rem;font-weight:800}
+button{border:0;border-radius:13px;padding:12px 16px;font-weight:850;background:var(--purple);color:white;cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid var(--yellow);outline-offset:3px}.back{background:#283052;color:white;text-decoration:none;padding:11px 15px;border-radius:12px;font-weight:800}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.note{background:#1b2346;border:1px solid #38436b;border-radius:17px;padding:16px}.note strong{display:block;color:var(--yellow);margin-bottom:5px}.note p{margin:0;color:#d9def3;font-size:.92rem}
+footer{padding:22px 0;color:#b9c1df;font-size:.85rem;border-top:1px solid #343b5d;margin-top:24px}
+@media(max-width:700px){.wrap{padding:14px}.notes{grid-template-columns:1fr}.info{grid-template-columns:1fr}.world{border-radius:16px}svg{min-height:250px}}
+@media(prefers-reduced-motion:no-preference){.plane{animation:drift 18s ease-in-out infinite alternate}@keyframes drift{from{transform:translateX(-12px)}to{transform:translateX(26px)}}}
+</style>
+</head>
+<body>
+<header><div class="brand">CICAN <b>✦</b> AIRPORT LAW</div><a class="back" href="./">← Game home</a></header>
+<main class="wrap">
+<div class="intro"><div><div class="eyebrow">THE AIRPORT IS THE GAME WORLD</div><h1>Dublin Airport<br>in 2.5D</h1><p>Explore the first spatial blockout, grounded in Dublin Airport’s published passenger maps. Select a terminal area to inspect the reconstruction plan.</p></div><div class="status">RESEARCH BLOCKOUT · NOT FINAL GEOMETRY</div></div>
+<section class="world" aria-label="Interactive illustrated blockout of Dublin Airport public terminal areas">
+<svg viewBox="0 0 1100 650" role="group" aria-labelledby="maptitle mapdesc">
+<title id="maptitle">Dublin Airport 2.5D public passenger world blockout</title><desc id="mapdesc">An isometric concept blockout showing Terminal 1 and Terminal 2 as separate connected passenger buildings, with public-side approach and a connecting walkway. Select a building to inspect it.</desc>
+<defs>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#b9f4f0"/><stop offset="1" stop-color="#55bfc9"/></linearGradient>
+<linearGradient id="roof" x2="0" y2="1"><stop stop-color="#f8f2e7"/><stop offset="1" stop-color="#d5d9e7"/></linearGradient>
+<pattern id="windows" width="38" height="32" patternUnits="userSpaceOnUse"><rect x="4" y="4" width="27" height="21" rx="3" fill="url(#glass)" stroke="#47536d" stroke-width="2"/></pattern>
+<filter id="shadow" x="-30%" y="-30%" width="160%" height="170%"><feDropShadow dx="0" dy="14" stdDeviation="10" flood-color="#1b3450" flood-opacity=".28"/></filter>
+</defs>
+<path d="M0 390 Q240 330 520 390 T1100 370 V650 H0Z" fill="#9bd3a9"/>
+<path d="M0 510 L1100 390 L1100 470 L0 600Z" fill="#667d88" opacity=".8"/>
+<path d="M0 550 L1100 430" stroke="#fff" stroke-width="5" stroke-dasharray="25 24" opacity=".8"/>
+<g opacity=".55"><circle cx="80" cy="420" r="32" fill="#5b9b78"/><circle cx="1020" cy="365" r="40" fill="#5b9b78"/><circle cx="950" cy="390" r="24" fill="#5b9b78"/></g>
+<g class="plane" transform="translate(825 100)" fill="#fff" opacity=".75"><path d="M0 20 L95 0 L105 8 L64 25 L95 45 L86 50 L45 34 L22 43 L13 40 L29 28Z"/></g>
+<!-- T2 block -->
+<g class="hot selected" tabindex="0" role="button" aria-label="Select Terminal 2" data-area="t2">
+<path class="hit" d="M80 270 L300 160 L545 250 L325 375Z"/>
+<path d="M80 270 L300 160 L545 250 L325 375Z" fill="#f7f3e8" stroke="#34405c" stroke-width="5" filter="url(#shadow)"/>
+<path d="M80 270 L325 375 L325 475 L80 370Z" fill="#c8d0d9" stroke="#34405c" stroke-width="5"/>
+<path d="M325 375 L545 250 L545 350 L325 475Z" fill="#aebbc9" stroke="#34405c" stroke-width="5"/>
+<path d="M105 278 L300 182 L515 257 L322 354Z" fill="#d9e1e8" stroke="#34405c" stroke-width="3"/>
+<path d="M104 285 L322 377 L322 446 L104 354Z" fill="url(#windows)" stroke="#34405c" stroke-width="3"/>
+<path d="M334 377 L525 268 L525 337 L334 445Z" fill="url(#windows)" stroke="#34405c" stroke-width="3"/>
+<path d="M160 256 L300 190 L452 244 L312 312Z" fill="#fff" opacity=".45"/>
+<text x="300" y="310" text-anchor="middle" fill="#17203c" font-size="29" font-weight="950">TERMINAL 2</text>
+<text x="300" y="337" text-anchor="middle" fill="#34405c" font-size="15" font-weight="800">PASSENGER TERMINAL</text>
+</g>
+<!-- connecting corridor -->
+<g class="hot" tabindex="0" role="button" aria-label="Select terminal connection" data-area="link">
+<path class="hit" d="M515 275 L660 205 L730 235 L580 320Z"/>
+<path d="M515 275 L660 205 L730 235 L580 320Z" fill="#f8f4e8" stroke="#34405c" stroke-width="4"/>
+<path d="M580 320 L730 235 L730 278 L580 363Z" fill="#aebbc9" stroke="#34405c" stroke-width="4"/>
+<path d="M530 278 L660 220 L705 238 L575 300Z" fill="url(#glass)" stroke="#34405c" stroke-width="2"/>
+<text x="625" y="196" text-anchor="middle" fill="#17203c" font-size="15" font-weight="900">LINK / WALKWAY</text>
+</g>
+<!-- T1 block -->
+<g class="hot" tabindex="0" role="button" aria-label="Select Terminal 1" data-area="t1">
+<path class="hit" d="M625 330 L825 225 L1050 305 L850 425Z"/>
+<path d="M625 330 L825 225 L1050 305 L850 425Z" fill="#f7f3e8" stroke="#34405c" stroke-width="5" filter="url(#shadow)"/>
+<path d="M625 330 L850 425 L850 515 L625 420Z" fill="#c8d0d9" stroke="#34405c" stroke-width="5"/>
+<path d="M850 425 L1050 305 L1050 395 L850 515Z" fill="#aebbc9" stroke="#34405c" stroke-width="5"/>
+<path d="M650 337 L825 245 L1024 313 L848 405Z" fill="#d9e1e8" stroke="#34405c" stroke-width="3"/>
+<path d="M650 347 L848 435 L848 490 L650 402Z" fill="url(#windows)" stroke="#34405c" stroke-width="3"/>
+<path d="M860 435 L1030 333 L1030 385 L860 488Z" fill="url(#windows)" stroke="#34405c" stroke-width="3"/>
+<text x="845" y="370" text-anchor="middle" fill="#17203c" font-size="29" font-weight="950">TERMINAL 1</text>
+<text x="845" y="394" text-anchor="middle" fill="#34405c" font-size="15" font-weight="800">PASSENGER TERMINAL</text>
+</g>
+<!-- public forecourt -->
+<g class="hot" tabindex="0" role="button" aria-label="Select public forecourt and arrivals approach" data-area="forecourt">
+<path class="hit" d="M260 465 L470 365 L680 455 L470 560Z"/>
+<path d="M260 465 L470 365 L680 455 L470 560Z" fill="#e9d8b8" stroke="#52617b" stroke-width="3"/>
+<path d="M300 466 L470 385 L640 458" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="12 10"/>
+<text x="470" y="475" text-anchor="middle" fill="#28334f" font-size="17" font-weight="900">PUBLIC APPROACH</text>
+</g>
+<!-- stylised people -->
+<g fill="#7957e8" stroke="#28334f" stroke-width="3"><circle cx="420" cy="520" r="9"/><path d="M412 532h16l8 27h-32z"/><circle cx="700" cy="470" r="9"/><path d="M692 482h16l8 27h-32z"/></g>
+<g fill="#ff7880" stroke="#28334f" stroke-width="3"><circle cx="750" cy="545" r="8"/><path d="M743 556h14l7 24h-28z"/></g>
+<g transform="translate(35 35)"><rect width="210" height="54" rx="14" fill="#111832" opacity=".9"/><text x="16" y="22" fill="#5cddd0" font-size="12" font-weight="900" letter-spacing="2">DUBLIN AIRPORT</text><text x="16" y="42" fill="#fff8e9" font-size="15" font-weight="800">PUBLIC-SIDE BLOCKOUT</text></g>
+</svg>
+<div class="info" aria-live="polite"><div><span class="tag" id="areaTag">TERMINAL 2 · REFERENCE ZONE</span><h2 id="areaTitle">Terminal 2</h2><p id="areaText">The first selectable terminal block. Interior geometry, check-in hall, passenger circulation and finishes are next reconstruction layers.</p></div><button id="inspect">INSPECT THIS AREA</button></div>
+</section>
+<section class="notes">
+<div class="note"><strong>REAL-WORLD BASIS</strong><p>Terminal names, terminal relationship and public passenger areas are being grounded in official Dublin Airport maps and passenger guides.</p></div>
+<div class="note"><strong>WHAT THIS IS</strong><p>A first spatial and interaction prototype. The artwork is an abstract blockout, not a dimensionally accurate architectural replica.</p></div>
+<div class="note"><strong>WHAT COMES NEXT</strong><p>Reference capture and modelling of public-facing halls, check-in, arrivals, shops, seating, signs and passenger routes.</p></div>
+</section>
+<footer>Independent educational game project. This is not an official Dublin Airport map or navigation aid. Restricted operational and security-sensitive infrastructure is intentionally excluded. <br><br>Reference starting points: <a href="https://www.dublinairport.com/at-the-airport/the-map" target="_blank" rel="noreferrer">Dublin Airport interactive map</a> · <a href="https://www.dublinairport.com/at-the-airport/the-map/how-to-use-the-map" target="_blank" rel="noreferrer">Map guide</a> · <a href="https://www.dublinairport.com/docs/default-source/default-document-library/a-short-guide.pdf" target="_blank" rel="noreferrer">Dublin Airport short guide</a>.</footer>
+</main>
+<script>
+(()=>{const data={
+t2:['TERMINAL 2 · REFERENCE ZONE','Terminal 2','The first selectable terminal block. Interior geometry, check-in hall, passenger circulation and finishes are next reconstruction layers.'],
+link:['INTER-TERMINAL CONNECTION','Connecting walkway','The official passenger information describes connections between T1 and T2. Exact level transitions and public route details must be modelled from current official map layers.'],
+t1:['TERMINAL 1 · REFERENCE ZONE','Terminal 1','The second selectable terminal block. We will reconstruct its public check-in, arrivals, departures and passenger-facing concourses from references.'],
+forecourt:['PUBLIC APPROACH · REFERENCE ZONE','Public approach and forecourt','This represents the landside passenger approach only. Road geometry, kerbs, bus/taxi areas and entrances need separate reference-based modelling.']
+};
+let selected='t2';const nodes=[...document.querySelectorAll('[data-area]')];
+function choose(id){selected=id;nodes.forEach(n=>n.classList.toggle('selected',n.dataset.area===id));const d=data[id];document.getElementById('areaTag').textContent=d[0];document.getElementById('areaTitle').textContent=d[1];document.getElementById('areaText').textContent=d[2];}
+nodes.forEach(n=>{n.addEventListener('click',()=>choose(n.dataset.area));n.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose(n.dataset.area);}})});
+document.getElementById('inspect').addEventListener('click',()=>{const d=data[selected];document.getElementById('areaText').textContent=d[2]+' Selected for the next detailed modelling pass.';});
+})();
+</script>
+</body></html>
