@@ -67,6 +67,7 @@ The first public-quality Ireland release (Dublin plus Shannon, with a defined an
 - Homepage now loads the lesson data at runtime and displays a clear retry-oriented failure state if the data file cannot be loaded; it does not silently invent fallback legal content.
 - Added `scripts/validate_curriculum.py` to check required metadata, unique IDs, answer structure and exactly one correct answer per question.
 - CI workflow now runs curriculum validation alongside catalogue validation and homepage smoke checks when curriculum files change.
+- First CI attempt correctly caught a stale homepage-only assertion after the takeaway moved into curriculum data; the smoke test was corrected to inspect the curriculum file. The corrected CI run is queued as of this tracker update.
 - Structural checks are recorded separately from browser testing, legal review and deployment confirmation.
 
 ## Next implementation task
