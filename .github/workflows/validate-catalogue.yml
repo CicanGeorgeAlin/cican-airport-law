@@ -19,6 +19,8 @@ on:
       - "scripts/smoke_homepage.py"
       - "index.html"
       - "data/airport-catalogue.v1.json"
+      - "data/legal-source-register.ie.v1.json"
+      - "scripts/validate_legal_registry.py"
       - "scripts/validate_catalogue.py"
       - ".github/workflows/validate-catalogue.yml"
 
