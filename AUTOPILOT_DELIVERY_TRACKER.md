@@ -126,3 +126,15 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - Corrected the workflow step to use normal YAML line breaks and committed the correction.
 - The connected GitHub integration has not yet returned a workflow run for the corrected workflow commit. CI therefore remains **unconfirmed**, not passed.
 - The legal register itself was re-fetched from the default branch and parsed as JSON; ten records were confirmed, all still in `source_collected` state.
+
+
+## Irish statutory framework expansion — 22 December 2026
+
+- Expanded the Ireland source register from ten to fourteen records with four primary-law entries: State Airports Act 2004 (section 15), Immigration Act 2004 (section 3), Customs Act 2015 (section 6), and Air Navigation and Transport Act 2022.
+- The revised State Airports Act section 15 identifies separate bye-law-making companies for Dublin and Shannon, and permits different provisions for different airports. It also distinguishes bye-law provisions stated to be penal. This provides a statutory framework for keeping local airport rules separate.
+- Added Immigration Act section 3 only as a statutory source lead for appointment/functions of immigration officers; it is not represented as a complete account of admission decisions or immigration powers.
+- Added Customs Act section 6 as a source lead for customs-airport designation. Airport-specific current designations and the EU Union Customs Code still require review.
+- Added the Air Navigation and Transport Act 2022 as a governance source lead. Its own commencement provision allows different commencement dates, so no unverified assumptions are made about the commencement of every function.
+- Corrected the validation workflow's malformed step and restored the homepage smoke-test step. The legal registry validator now runs on both push and pull-request changes to the register/validator.
+- The new source register records remain `source_collected`; no new legal teaching conclusion is approved. A statutory text lead, revised text or institutional description is not itself a qualified legal review.
+- Registry record count: **14**. Overall project estimate remains **12% provisional**; no credit is claimed for a completed Irish legal foundation, Dublin profile or Shannon profile.
