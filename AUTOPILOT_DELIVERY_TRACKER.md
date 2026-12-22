@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** c8a44d51b692d01d5d082ffb724adc0ca708ed70
+**Latest rebuild commit:** a2a4b35b02e84e2ae965bd47afa9bbbc6df55b5d
 
 ## New weighted roadmap
 
@@ -105,3 +105,19 @@ On every continuation, report latest commit SHA, exact files changed, tests and 
 - Latest commit: `c8a44d51b692d01d5d082ffb724adc0ca708ed70`.
 - Validation and Pages deployment results are pending a fresh Actions check.
 - Overall completion remains **8% provisional**. Visual lock remains pending current deployment and real-device review.
+
+
+## Typography and spacing rhythm refinement — 22 December 2026
+
+- User requested a permanent-quality visual pass focused on spacing between text and content groups.
+- Added a consistent typography rhythm for hero title/body copy, section headings, section descriptions, search field/button, helper text, airport cards, knowledge cards, coverage notice and footer.
+- Increased line-height where paragraphs need breathing room; tightened oversized gaps where they created unnecessary vertical scrolling.
+- Adjusted mobile hero artwork height and mascot inset to keep the top of the page balanced on phones.
+- Added narrower-phone overrides for card typography and spacing while retaining a two-column knowledge grid.
+- Corrected earlier mobile selector coverage by applying explicit mobile rules to the actual `.sectionhead` and `.topic` elements.
+- No content or legal meaning changed.
+- Files changed: `index.html` and this tracker.
+- Latest commit: `a2a4b35b02e84e2ae965bd47afa9bbbc6df55b5d`.
+- Pages deployment workflow `50971715283` was queued at check time. The prior removal-panel deployment `50971454670` succeeded. The prior homepage catalogue validation `50971441621` succeeded, but it predates the spacing-only commit.
+- Browser-based visual inspection at actual phone dimensions remains outstanding. Do not mark the visual baseline locked yet.
+- Overall completion remains **8% provisional**; this is a polish pass, not completion of the broader airport-law platform.
