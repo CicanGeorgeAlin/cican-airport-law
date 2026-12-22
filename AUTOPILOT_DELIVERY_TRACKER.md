@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** a293e2a8a66da6e8e01397c635a7797957ba73e7
+**Latest rebuild commit:** 521f630535b4d6492e393f4b1861d16d18ce7397
 
 ## New weighted roadmap
 
@@ -81,3 +81,15 @@ On every continuation, report latest commit SHA, exact files changed, tests and 
 - Desktop layout remains unchanged by this responsive-only adjustment.
 - Pages deployment and validation for commit `a293e2a8a66da6e8e01397c635a7797957ba73e7` were queued at check time. Earlier Pages deployment for `38276ba7e687f9414ed5e4b7d8d10b5a39ba3aa8` succeeded, but that predates this mobile correction.
 - Screenshot-guided CSS adjustment is implemented; actual-device reinspection is still required before visual baseline lock. No claim of full mobile QA.
+
+
+## Dark-theme screenshot correction — 22 December 2026
+
+- User's latest mobile screenshot exposed a critical contrast defect: the dark-mode search button inherited the light text colour and became nearly white, leaving white button text with insufficient contrast.
+- Corrected the dark-mode search/primary button to use Sunshine `#ffd166` with dark ink `#17243a`; computed contrast is approximately **10.79:1**, comfortably above WCAG AA.
+- Fixed the linked brand wordmark underline and constrained the mobile hero illustration to a fixed 210px height to avoid an oversized visual block on narrow screens.
+- Updated the homepage smoke test to assert the dark-mode button contrast rule and compact mobile hero sizing.
+- Latest commit: `521f630535b4d6492e393f4b1861d16d18ce7397`.
+- Validation and Pages deployment workflows for this commit were queued at check time; results pending.
+- The previous deployment for `db7c11a27b53b60db451575b01b1c092628e4383` succeeded, but does not include these newest dark-mode fixes.
+- Completion remains **8% provisional**; visual design lock remains pending actual-device reinspection and passing current CI.
