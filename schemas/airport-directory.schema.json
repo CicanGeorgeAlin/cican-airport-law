@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "record_type": "airport_directory_entry",
+  "status_values": [
+    "seed",
+    "researching",
+    "source_collected",
+    "under_review",
+    "verified",
+    "needs_update",
+    "closed",
+    "unknown"
+  ],
+  "required_fields": [
+    "id",
+    "official_name",
+    "country_code",
+    "country_name",
+    "facility_type",
+    "operational_status",
+    "identifiers",
+    "provenance",
+    "coverage"
+  ],
+  "field_contract": {
+    "id": "Stable CICAN internal identifier; never reuse for a different facility.",
+    "official_name": "Name supported by authoritative or clearly attributed source.",
+    "country_code": "ISO 3166-1 alpha-2 code.",
+    "country_name": "Country name.",
+    "facility_type": "Controlled facility type; do not infer.",
+    "operational_status": "active, seasonal, closed, planned, or unknown.",
+    "identifiers": {
+      "iata": "Optional three-letter IATA location identifier.",
+      "icao": "Optional four-letter ICAO location indicator.",
+      "national": "Optional national identifier with issuing authority."
+    },
+    "coordinates": "Optional decimal latitude/longitude with source and precision.",
+    "provenance": {
+      "sources": "Publisher, URL, source type and date checked.",
+      "last_checked": "ISO 8601 date.",
+      "confidence": "high, medium, low, or unresolved with rationale."
+    },
+    "coverage": {
+      "directory_status": "seed, researching, source_collected, under_review, verified, needs_update, or unknown.",
+      "legal_profile_status": "not_started, researching, source_collected, under_review, verified, needs_update, or not_applicable.",
+      "topics_reviewed": "Explicit topic list; empty means none reviewed.",
+      "limitations": "Plain-language explanation of gaps and exclusions."
+    }
+  },
+  "integrity_rules": [
+    "Directory record does not imply verified legal profile.",
+    "Do not invent identifiers, coordinates, facility types or legal instruments.",
+    "Do not treat airport operator policy as legislation.",
+    "Record conflicting sources instead of silently choosing one.",
+    "Closed and inactive facilities remain distinguishable from active passenger airports.",
+    "Every displayed verification status must be supported by review evidence."
+  ]
+}
