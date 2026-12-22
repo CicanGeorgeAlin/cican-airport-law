@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** 676933c12c850da8d6ded11e51f09669010d11a5
+**Latest rebuild commit:** 855d316638706f7b8d41d82e8998224f0b70a11a
 
 ## New weighted roadmap
 
@@ -60,3 +60,13 @@ On every continuation, report latest commit SHA, exact files changed, tests and 
 - Latest commit: `676933c12c850da8d6ded11e51f09669010d11a5`.
 - GitHub Actions validation run `50970291135` and Pages deployment run `50970289942` were queued at the time checked. No success is claimed until they complete.
 - Overall completion remains **8% provisional**. The design refinement advances visual QA but does not yet satisfy the full visual-system acceptance gate, which includes mobile/desktop browser inspection and accessibility testing.
+
+
+## Homepage QA harness reset — 22 December 2026
+
+- The first validation run after the visual changes failed only at the homepage smoke-test step. The test was still asserting the retired chat-first interface, while the public homepage had been deliberately rebuilt as a global airport discovery experience. The catalogue, curriculum and legal-register structural validators all passed in that run.
+- Replaced the stale smoke test with checks for the current global homepage: six starter airport records, six knowledge categories, search and theme controls, accessible pressed-state updates, focus styles, reduced-motion support, visible coverage caveats and duplicate HTML IDs.
+- The updated validation workflow was queued on commit `855d316638706f7b8d41d82e8998224f0b70a11a`; result not yet available at the time of this tracker update.
+- The Pages deployment workflow for that same commit was also queued. Live visual inspection and mobile/desktop browser testing remain outstanding.
+- Files changed in the visual refinement and QA continuation: `index.html`, `scripts/smoke_homepage.py`, and this tracker.
+- Current overall completion remains **8% provisional**. The design is improved and key colour pairs have been calculated, but the visual baseline is not locked until the updated checks pass and real browser/device inspection is completed.
