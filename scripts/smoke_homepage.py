@@ -7,7 +7,7 @@ html = Path("index.html").read_text(encoding="utf-8")
 required = [
     'id="theme"', 'aria-pressed="false"', 'id="search"', 'id="q"',
     'id="airportGrid"', 'id="empty"', 'id="airports"', 'id="knowledge"',
-    'id="trust"', "function render(list)", "function search()",
+    "function render(list)", "function search()",
     "prefers-reduced-motion", "focus-visible", "#090d18", "#151d31",
     "International frameworks", "Regional law", "National legislation",
     "Airport-specific rules", "Passenger rights", "Practical guidance",
@@ -22,8 +22,8 @@ required = [
 missing = [item for item in required if item not in html]
 if missing:
     raise SystemExit("Airport homepage smoke check failed; missing: " + ", ".join(missing))
-if "No source, no verified legal conclusion." in html:
-    raise SystemExit("Legacy chat-first homepage content remains")
+if "Friendly guide. Serious evidence." in html or 'id="trust"' in html:
+    raise SystemExit("Removed explanatory evidence panel has returned")
 
 class IDs(HTMLParser):
     def __init__(self):
