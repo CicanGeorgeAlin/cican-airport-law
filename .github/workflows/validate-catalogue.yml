@@ -7,6 +7,8 @@ on:
       - "scripts/smoke_homepage.py"
       - "data/airport-catalogue.v1.json"
       - "data/curriculum-foundations.v1.json"
+      - "data/legal-source-register.ie.v1.json"
+      - "scripts/validate_legal_registry.py"
       - "scripts/validate_curriculum.py"
       - "scripts/validate_catalogue.py"
       - ".github/workflows/validate-catalogue.yml"
@@ -35,5 +37,5 @@ jobs:
         run: python scripts/validate_catalogue.py
       - name: Validate versioned curriculum structure
         run: python scripts/validate_curriculum.py
-      - name: Smoke-test homepage learning interface
+      - name: Validate Ireland legal source register structure\n        run: python scripts/validate_legal_registry.py\n      - name: Smoke-test homepage learning interface
         run: python scripts/smoke_homepage.py
