@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** 521f630535b4d6492e393f4b1861d16d18ce7397
+**Latest rebuild commit:** c8a44d51b692d01d5d082ffb724adc0ca708ed70
 
 ## New weighted roadmap
 
@@ -93,3 +93,15 @@ On every continuation, report latest commit SHA, exact files changed, tests and 
 - Validation and Pages deployment workflows for this commit were queued at check time; results pending.
 - The previous deployment for `db7c11a27b53b60db451575b01b1c092628e4383` succeeded, but does not include these newest dark-mode fixes.
 - Completion remains **8% provisional**; visual design lock remains pending actual-device reinspection and passing current CI.
+
+
+## Homepage simplification — remove explanatory evidence panel — 22 December 2026
+
+- User explicitly requested removal of the large "Friendly guide. Serious evidence." panel because it disrupted the visual design.
+- Removed the entire panel, all four checklist rows, its dedicated section styling and the "Our standards" navigation link.
+- Preserved the evidence-first product principles in the research/data model and roadmap; they do not need a large promotional explanation on the homepage.
+- Updated the automated homepage smoke test to fail if the removed panel returns.
+- Files changed: `index.html`, `scripts/smoke_homepage.py`, this tracker.
+- Latest commit: `c8a44d51b692d01d5d082ffb724adc0ca708ed70`.
+- Validation and Pages deployment results are pending a fresh Actions check.
+- Overall completion remains **8% provisional**. Visual lock remains pending current deployment and real-device review.
