@@ -37,4 +37,14 @@ if duplicates:
     raise SystemExit("Duplicate HTML IDs: " + ", ".join(duplicates))
 if html.count("addEventListener") < 5:
     raise SystemExit("Expected interactive chat and journey handlers")
+if r"\\nfunction" in html or r"\\nconst" in html:
+    raise SystemExit("Malformed literal newline escape found in homepage JavaScript")
+if "function savePreference(" not in html or "function readPreference(" not in html:
+    raise SystemExit("Journey preference helpers missing")
+if "loadAirportCatalogue();" not in html or "catalogueFallback" not in html:
+    raise SystemExit("Airport catalogue live-load/fallback path missing")
+if 'getElementById(\'composer\').addEventListener(\'submit\'' not in html:
+    raise SystemExit("Message composer submit handler missing")
+if 'querySelectorAll(\'[data-prompt]\')' not in html or "newChat" not in html:
+    raise SystemExit("Quick prompt or new conversation handlers missing")
 print("Chat homepage smoke check passed: chat-first shell, journey controls, lesson loader, prompts and unique IDs.")
