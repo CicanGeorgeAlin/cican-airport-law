@@ -39,4 +39,5 @@ jobs:
         run: python scripts/validate_curriculum.py
       - name: Validate Ireland legal source register structure
         run: python scripts/validate_legal_registry.py
+      - name: Smoke-test homepage learning interface
         run: python scripts/smoke_homepage.py
