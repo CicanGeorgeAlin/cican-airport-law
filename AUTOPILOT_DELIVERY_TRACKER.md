@@ -42,7 +42,7 @@ Overall completion is weighted by deliverables, not time spent or documents writ
 
 ## Current measured progress
 
-**Overall: 8% (provisional).**
+**Overall: 11% (provisional).**
 
 This recognises the completed strategy and baseline architecture plus the airport selector, journey-context controls and a five-question deterministic practice lesson, now driven by a separately versioned curriculum data file with answer explanations, hints, restart and session-only score. The first data-driven curriculum slice earns a further 1% because content is now separated from interface code and structurally validated in CI. It does not award credit for a full conversational tutor, complete legal research, verified airport profiles or certificate system.
 
@@ -73,3 +73,14 @@ The first public-quality Ireland release (Dublin plus Shannon, with a defined an
 ## Next implementation task
 
 Confirm a successful Actions run and live deployment; then add browser-level mobile/accessibility checks and begin the source registry review for the Irish legal foundation.
+
+
+## Chat-first experience replacement — current stage
+
+- Replaced the public `index.html` homepage in the existing repository with a new chat-first academy interface. The chat is now the primary product surface; the previous game-style navigation and old homepage layout are no longer the public landing experience.
+- Added journey context controls (airport and departure/arrival/transit/learning context), connected to the existing airport catalogue.
+- Added conversational welcome, typed-message composer, quick-start prompts, Legal Detective entry, and an interactive one-question-at-a-time practice lesson using the versioned curriculum.
+- The current conversation logic is a deterministic learning preview, not a live generative AI assistant. It must not be described as a fully adaptive AI chat until a secure server-side model and source-constrained retrieval are implemented.
+- Preserved the previous homepage as `legacy-prototype.html` for reference.
+- Replaced the homepage smoke test with checks for the new chat-first interface and absence of old public navigation.
+- Pending: confirm CI, inspect the live deployed page on mobile and desktop, then implement the secure conversational backend and source-grounded answer pipeline.
