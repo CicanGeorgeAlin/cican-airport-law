@@ -95,3 +95,14 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - Made optional airport/journey preference storage resilient where browser storage is unavailable; the learning interface can still run without saved preferences.
 - Automated validation is not a substitute for a real browser/device usability test. Manual mobile and desktop interaction checks remain outstanding.
 - The current chat remains a deterministic learning preview, not a connected AI legal assistant. Secure model integration, source-grounded retrieval, legal verification and airport profile work remain future stages.
+
+
+## Ireland legal source register — initial research seed — 22 December 2026
+
+- Added `data/legal-source-register.ie.v1.json` with six structured official-source records: Aviation Regulation Act 2001; EU Regulations 261/2004 and 1107/2006; Dublin/Cork Airport Bye-Laws 2014; Shannon Airport Bye-Laws 2015; and the Irish Aviation Authority's official institutional description.
+- Each record separates legal character, jurisdiction/airport scope, source URL, pinpoint provisions, status and unresolved review notes. The register deliberately labels every entry `source_collected`, not legally verified or lesson-ready.
+- The two airport bye-law texts were distinguished: S.I. No. 618/2014 states it applies to Cork and Dublin; S.I. No. 69/2015 states it applies to Shannon. This is a key protection against transferring one airport's local rules to another.
+- The IAA page is classified as official regulator information, not legislation. Its descriptions must not be used as proof of a specific statutory power without checking the enabling provisions.
+- JSON syntax was parsed successfully and six records were confirmed. No new legal lesson was published from these leads.
+- Remaining work: current consolidated text and amendment checks, provision-level mapping, enforcement-body verification, and qualified legal review. Automated data validation, legal review and browser testing remain separate gates.
+- Progress estimate adjusted from 11% to **12% provisional** to recognise the first structured, primary-source-led registry slice. No completion credit is claimed for a verified Irish legal foundation or completed airport profile.
