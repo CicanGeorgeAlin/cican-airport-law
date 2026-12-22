@@ -138,3 +138,17 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - Corrected the validation workflow's malformed step and restored the homepage smoke-test step. The legal registry validator now runs on both push and pull-request changes to the register/validator.
 - The new source register records remain `source_collected`; no new legal teaching conclusion is approved. A statutory text lead, revised text or institutional description is not itself a qualified legal review.
 - Registry record count: **14**. Overall project estimate remains **12% provisional**; no credit is claimed for a completed Irish legal foundation, Dublin profile or Shannon profile.
+
+
+## Ireland airport authority map and operational sources — 22 December 2026
+
+- Expanded the Ireland source register from 14 to **19 records**, adding official institutional/operational records for the IAA, AirNav Ireland, daa/Dublin Airport management, Revenue customs-appointed airports and the Garda Dublin Airport station directory.
+- Added `research/IRELAND_AIRPORT_AUTHORITY_MAP.md` to distinguish regulator, air navigation service provider, airport company/operator, customs authority, immigration authorities and police.
+- Current official sources inspected show the IAA describes itself as Ireland's civil aviation regulator, while AirNav Ireland describes itself as providing air traffic management and related services. The organisations must not be conflated.
+- daa's official profile says its principal activities include operating and managing Dublin and Cork airports. Shannon's separate airport-company framework remains grounded in the State Airports Act 2004 and State Airports (Shannon Group) Act 2014; current corporate/operator identity still needs a fresh primary-source check.
+- Revenue's page published 3 June 2026 lists Dublin, Cork and Shannon as Type I customs airports. This is airport appointment information, not a passenger allowance or a prediction of inspection.
+- Garda's official station directory confirms a Garda station at Dublin Airport. This is not a full statement of police powers; airport authorised officers and private security remain distinct roles.
+- The corrected validation workflow completed successfully on commit `758bb2ba29c9149dbb777df581344f8fdbb11ab5`. All four steps passed: catalogue validator, curriculum validator, legal registry validator and homepage smoke test.
+- The later legal-register commit and latest tracker/map commits still require their own validation run and Pages deployment confirmation. A newer Pages deployment was observed in progress; do not infer completion from an earlier run.
+- All 19 Ireland register records remain `source_collected`. No legal lesson is approved and Dublin/Shannon profiles remain researching.
+- Overall project estimate remains **12% provisional**. The authority map is a research artefact, not completion of the statutory legal foundation or qualified legal review.
