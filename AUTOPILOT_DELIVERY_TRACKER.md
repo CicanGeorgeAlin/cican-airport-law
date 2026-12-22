@@ -106,3 +106,15 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - JSON syntax was parsed successfully and six records were confirmed. No new legal lesson was published from these leads.
 - Remaining work: current consolidated text and amendment checks, provision-level mapping, enforcement-body verification, and qualified legal review. Automated data validation, legal review and browser testing remain separate gates.
 - Progress estimate adjusted from 11% to **12% provisional** to recognise the first structured, primary-source-led registry slice. No completion credit is claimed for a verified Irish legal foundation or completed airport profile.
+
+
+## Ireland source register expansion and CI safeguards — 22 December 2026
+
+- Expanded the Ireland register from six to ten source records.
+- Added Regulation (EC) No 300/2008 (civil aviation security) and Commission Implementing Regulation (EU) 2015/1998. EUR-Lex currently identifies consolidated versions dated 02/08/2026 and 01/10/2026 respectively at the time checked. Both remain `source_collected`; the implementing regulation's annexes require controlled review and security-sensitive details will not be exposed in passenger lessons.
+- Added Irish Immigration Service Delivery's border-entry guidance for non-EU, non-EEA, non-Swiss and non-UK nationals. It is classified as official operational guidance, not legislation, and its limited nationality/journey scope is recorded.
+- Added Data Protection Commission GDPR-rights guidance as regulator guidance, not legislative text. Airport data-processing scenarios still require activity-specific controller, legal-basis and statutory review.
+- Added `scripts/validate_legal_registry.py` to check required metadata, unique IDs, HTTPS source URLs, allowed review states and a safeguard preventing a research-seed register from silently promoting entries to reviewed/published.
+- Updated the GitHub Actions validation workflow to run the new legal registry validator whenever the registry or validator changes.
+- The registry now contains ten records. Source inclusion remains distinct from current legal verification, qualified review and lesson publication.
+- Progress remains **12% provisional**: this continuation improves source breadth and quality controls, but does not yet satisfy the weighted acceptance criteria for a reviewed Irish legal foundation or verified airport profile.
