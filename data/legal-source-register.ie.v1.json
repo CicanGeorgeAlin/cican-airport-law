@@ -324,6 +324,139 @@
       "reviewer": null,
       "review_notes": "Do not imply that every CCTV, body-scanner, biometric or border-data processing operation has the same controller, legal basis or rights response. Map each processing activity and applicable law before a scenario is published.",
       "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-ACT-STATE-AIRPORTS-2004",
+      "title": "State Airports Act 2004 — section 15, airport bye-laws",
+      "issuer": "Oireachtas",
+      "instrument_number": "No. 32 of 2004",
+      "source_type": "Act",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://revisedacts.lawreform.ie/eli/2004/act/32/section/15/revised/en/html",
+      "legal_character": "Primary national legislation. Section 15 confers airport bye-law-making powers on the relevant airport company for a State airport it manages or controls.",
+      "territorial_scope": "Republic of Ireland; section 15 applies to State airports and other airports under the distinct subsections.",
+      "personal_scope": "Airport company and persons/vehicles to whom bye-laws made under the section apply; individual bye-law definitions and provisions govern.",
+      "subject_scope": "Bye-law-making purposes include admission/exclusion, queues, trespass, safety, activities/services, airside operations, order, nuisance, property, management and security; section 15(16) defines the relevant company for Dublin and Shannon.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Revised section text inspected, including amendments inserted by State Airports (Shannon Group) Act 2014 and editorial notes identifying the 2014 Dublin/Cork and 2015 Shannon bye-laws. Recheck current revised text and commencement of all relevant subsections before legal publication.",
+      "current_text_status": "Law Reform Commission revised section 15 inspected; primary Act and amending enactments remain the authoritative legal texts.",
+      "pinpoint_provisions": [
+        "Section 15(1)-(3) (bye-law power and purposes)",
+        "Section 15(4) (different provisions for airports/classes)",
+        "Section 15(9) (penal provisions)",
+        "Section 15(11) (display)",
+        "Section 15(16) (relevant airport companies)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "This source explains why Dublin and Shannon have separate bye-laws and why local airport rules are not a single national rulebook. Do not treat every breach of any bye-law as automatically criminal: identify whether the specific provision is stated to be penal and check current text and procedural requirements.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-ACT-IMMIGRATION-2004",
+      "title": "Immigration Act 2004 — immigration officers and port controls",
+      "issuer": "Oireachtas",
+      "instrument_number": "No. 1 of 2004",
+      "source_type": "Act",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://revisedacts.lawreform.ie/eli/2004/act/1/section/3/revised/en/html",
+      "legal_character": "Primary national legislation; provisions must be read with amendments and other applicable immigration legislation.",
+      "territorial_scope": "Republic of Ireland; section 3 refers to ports in the State and persons arriving at or leaving them.",
+      "personal_scope": "Section 3 concerns immigration officers and medical inspectors appointed under the Act and persons within the statutory description, including non-nationals in the specified circumstances.",
+      "subject_scope": "Appointment and statutory functions of immigration officers; section 3 includes powers to enter or board vessels and detain/examine persons reasonably believed to be non-nationals arriving at or leaving a port, and require passport or equivalent identity documents.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Revised section page inspected. Full current Act, later amendments, related legislation and constitutional/EU constraints require provision-level review.",
+      "current_text_status": "Law Reform Commission revised section 3 inspected; complete statutory framework and current operational practice not yet mapped.",
+      "pinpoint_provisions": [
+        "Section 3 (appointment of officers and specified powers)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Do not present this section as an exhaustive statement of immigration powers or the full admission decision framework. Check the current consolidated Act, related enactments, rights safeguards and exact facts before any teaching scenario.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-ACT-CUSTOMS-2015",
+      "title": "Customs Act 2015 — customs ports and airports",
+      "issuer": "Oireachtas",
+      "instrument_number": "No. 18 of 2015",
+      "source_type": "Act",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://revisedacts.lawreform.ie/eli/2015/act/18/section/6/revised/en/html",
+      "legal_character": "Primary national legislation, operating alongside directly applicable EU customs law including the Union Customs Code.",
+      "territorial_scope": "Republic of Ireland; section 6 concerns designation of places in the State as customs ports or customs airports.",
+      "personal_scope": "Revenue Commissioners and persons/entities affected by customs controls under the Customs Acts and applicable EU customs law.",
+      "subject_scope": "Section 6 authorises the Revenue Commissioners, in consultation with the Minister for Transport, to appoint customs ports/airports subject to conditions; it distinguishes Type I and Type II customs airports.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Revised section 6 inspected. Revenue guidance notes that EU customs legislation, particularly the Union Customs Code, now supplies most of the customs legal framework; confirm current designation orders and all relevant amendments before teaching.",
+      "current_text_status": "Law Reform Commission revised section 6 inspected; current airport-specific customs designation conditions not verified in this registry.",
+      "pinpoint_provisions": [
+        "Section 6 (customs ports and airports)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Do not infer that every airport has identical customs facilities, operating hours or permissions from section 6. Check current Revenue designation records and the Union Customs Code for the relevant journey and goods.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-ACT-AIR-NAVIGATION-TRANSPORT-2022",
+      "title": "Air Navigation and Transport Act 2022",
+      "issuer": "Oireachtas",
+      "instrument_number": "No. 40 of 2022",
+      "source_type": "Act",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.irishstatutebook.ie/eli/2022/act/40/enacted/en/html",
+      "legal_character": "Primary national legislation reorganising aspects of Irish air navigation and transport governance; commencement may be provision-specific.",
+      "territorial_scope": "Republic of Ireland and specified airspace/service functions as provided by the Act.",
+      "personal_scope": "State bodies, designated aviation entities and persons subject to particular provisions; must be mapped provision by provision.",
+      "subject_scope": "Air navigation services, institutional responsibilities and related aviation governance; section 14 describes objects of Irish Air Navigation and Air Navigation Services DAC.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Act provides for commencement by ministerial order and different dates for different provisions. Commencement orders and current revised provisions must be checked before attributing operational or regulatory responsibilities.",
+      "current_text_status": "Official enacted Act located; commencement and current revised text not yet mapped for all relevant provisions.",
+      "pinpoint_provisions": [
+        "Section 1(2) (commencement by order)",
+        "Part 3, including section 14 (objects of IANS)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Important for distinguishing the regulator from the air navigation service provider. Do not state that the IAA provides air traffic control; confirm the relevant commencement orders, statutory provisions and current AirNav Ireland institutional status.",
+      "dependent_lesson_ids": []
     }
   ],
   "next_review_tasks": [
@@ -335,6 +468,10 @@
     "Add primary sources for aviation security, customs, immigration, policing, equality, data protection and consumer protection only after topic-specific scope research.",
     "Review the current consolidated versions and relevant provisions of Regulations (EC) No 300/2008 and (EU) 2015/1998; preserve security-sensitive detail and do not publish restricted operational procedures.",
     "Map Irish immigration legislation and official border procedures separately for EU/EEA/Swiss/UK nationals, other nationals, arrivals and transit; do not turn guidance into law.",
-    "Review GDPR and Data Protection Act 2018 provisions alongside DPC guidance, then map specific airport data-processing contexts before creating scenarios."
+    "Review GDPR and Data Protection Act 2018 provisions alongside DPC guidance, then map specific airport data-processing contexts before creating scenarios.",
+    "Review the revised State Airports Act 2004 section 15 and the complete 2014/2015 airport bye-laws; map each local rule to its airport and identify penal provisions separately.",
+    "Review the Immigration Act 2004 and later amendments alongside EU free-movement law, other Irish immigration enactments, current official procedures and applicable safeguards.",
+    "Check current Revenue customs-airport designations and the Union Customs Code before creating airport-specific customs lessons.",
+    "Map commencement orders and current responsibilities under the Air Navigation and Transport Act 2022, including the distinction between the IAA and AirNav Ireland."
   ]
 }
