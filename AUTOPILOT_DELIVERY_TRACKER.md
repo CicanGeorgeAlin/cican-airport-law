@@ -84,3 +84,14 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - Preserved the previous homepage as `legacy-prototype.html` for reference.
 - Replaced the homepage smoke test with checks for the new chat-first interface and absence of old public navigation.
 - Pending: confirm CI, inspect the live deployed page on mobile and desktop, then implement the secure conversational backend and source-grounded answer pipeline.
+
+
+## Final visual and reliability double-check — 22 December 2026
+
+- Confirmed the GitHub Pages deployment workflow for the chat-first homepage commit completed successfully.
+- Confirmed the corrected catalogue/curriculum/homepage validation workflow completed successfully.
+- Rechecked the current homepage and curriculum structure. The curriculum contains five sequential source-reasoning questions and explicitly avoids verified airport-specific legal conclusions.
+- Applied a small polish pass: replaced placeholder suitcase avatars with the repository's existing CICAN mascot image in the welcome area and conversation, retaining a text fallback if the image fails.
+- Made optional airport/journey preference storage resilient where browser storage is unavailable; the learning interface can still run without saved preferences.
+- Automated validation is not a substitute for a real browser/device usability test. Manual mobile and desktop interaction checks remain outstanding.
+- The current chat remains a deterministic learning preview, not a connected AI legal assistant. Secure model integration, source-grounded retrieval, legal verification and airport profile work remain future stages.
