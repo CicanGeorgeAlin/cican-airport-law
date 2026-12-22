@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** 7f077273bae6ecd86b400331bad685201bca0759
+**Latest rebuild commit:** 676933c12c850da8d6ded11e51f09669010d11a5
 
 ## New weighted roadmap
 
@@ -44,3 +44,19 @@
 
 ## Reporting protocol
 On every continuation, report latest commit SHA, exact files changed, tests and outcomes, CI/deployment status, known limitations, revised completion percentage and live website link. Never claim a test, legal review or deployment succeeded without evidence.
+
+
+## Visual refinement and contrast review — 22 December 2026
+
+- Preserved the approved CICAN HAPPY WORLD layout and palette direction; refined rather than replaced the design.
+- Deepened the dark theme background to near-black `#090d18` with a distinct elevated surface `#151d31`, clearer borders and brighter muted text.
+- Improved placeholder and coverage-status badge contrast in dark mode.
+- Added visible keyboard focus rings for buttons, links and inputs; made category-card supporting text fully opaque.
+- Updated the theme control with an accessible `aria-pressed` state and synchronised the browser theme colour when toggled.
+- Darkened the hero headline gradient so the large display text has stronger contrast against the light background.
+- Calculated WCAG contrast ratios for key text pairs. Main body text: 14.97:1 light and 18.28:1 dark; muted body text: 4.63:1 light and 11.78:1 dark; dark-mode status text: 10.43:1. All six category-card text/background pairs measured between 6.95:1 and 10.02:1. These sampled pairs exceed WCAG AA thresholds for normal text. Gradient headline stops measured 3.97:1, 6.09:1 and 4.67:1 against the light background; against dark background 4.70:1, 3.07:1 and 4.00:1. The gradient is large display text; its lowest sampled stop still exceeds the 3:1 large-text threshold.
+- These are computed colour-pair checks, not a complete automated WCAG audit or a substitute for browser rendering and device testing.
+- Files changed in this continuation: `index.html` only for product UI; this tracker records the change.
+- Latest commit: `676933c12c850da8d6ded11e51f09669010d11a5`.
+- GitHub Actions validation run `50970291135` and Pages deployment run `50970289942` were queued at the time checked. No success is claimed until they complete.
+- Overall completion remains **8% provisional**. The design refinement advances visual QA but does not yet satisfy the full visual-system acceptance gate, which includes mobile/desktop browser inspection and accessibility testing.
