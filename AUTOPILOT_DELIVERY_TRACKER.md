@@ -118,3 +118,11 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - Updated the GitHub Actions validation workflow to run the new legal registry validator whenever the registry or validator changes.
 - The registry now contains ten records. Source inclusion remains distinct from current legal verification, qualified review and lesson publication.
 - Progress remains **12% provisional**: this continuation improves source breadth and quality controls, but does not yet satisfy the weighted acceptance criteria for a reviewed Irish legal foundation or verified airport profile.
+
+
+## CI workflow correction — 22 December 2026
+
+- The first workflow revision failed before a job was created because the new YAML step contained literal escaped newline characters. The failed run was inspected; no test result was claimed from it.
+- Corrected the workflow step to use normal YAML line breaks and committed the correction.
+- The connected GitHub integration has not yet returned a workflow run for the corrected workflow commit. CI therefore remains **unconfirmed**, not passed.
+- The legal register itself was re-fetched from the default branch and parsed as JSON; ten records were confirmed, all still in `source_collected` state.
