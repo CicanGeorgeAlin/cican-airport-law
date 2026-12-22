@@ -3,7 +3,7 @@
 **New rebuild baseline:** 22 December 2026  
 **Repository:** https://github.com/CicanGeorgeAlin/cican-airport-law  
 **Live website:** https://cicangeorgealin.github.io/cican-airport-law/  
-**Latest rebuild commit:** 855d316638706f7b8d41d82e8998224f0b70a11a
+**Latest rebuild commit:** a293e2a8a66da6e8e01397c635a7797957ba73e7
 
 ## New weighted roadmap
 
@@ -70,3 +70,14 @@ On every continuation, report latest commit SHA, exact files changed, tests and 
 - The Pages deployment workflow for that same commit was also queued. Live visual inspection and mobile/desktop browser testing remain outstanding.
 - Files changed in the visual refinement and QA continuation: `index.html`, `scripts/smoke_homepage.py`, and this tracker.
 - Current overall completion remains **8% provisional**. The design is improved and key colour pairs have been calculated, but the visual baseline is not locked until the updated checks pass and real browser/device inspection is completed.
+
+
+## Mobile visual correction from user screenshot — 22 December 2026
+
+- User-provided mobile screenshot identified that the evidence/trust panel was visually overpowering the page: the large dark block and four full-width checklist rows dominated the final screen, while the single-column knowledge cards created excessive vertical scrolling.
+- Preserved the dark evidence panel as a deliberate brand anchor, but reduced its mobile padding, heading/body sizing and vertical gaps.
+- At mobile widths the evidence checklist now uses two compact columns where space permits, collapsing to one column on narrow devices for legibility.
+- Knowledge cards now use a compact two-column mobile grid, reduced minimum height, smaller icon/title/body scale and tighter spacing. This directly addresses the oversized Passenger Rights and Practical Guidance cards visible in the screenshot.
+- Desktop layout remains unchanged by this responsive-only adjustment.
+- Pages deployment and validation for commit `a293e2a8a66da6e8e01397c635a7797957ba73e7` were queued at check time. Earlier Pages deployment for `38276ba7e687f9414ed5e4b7d8d10b5a39ba3aa8` succeeded, but that predates this mobile correction.
+- Screenshot-guided CSS adjustment is implemented; actual-device reinspection is still required before visual baseline lock. No claim of full mobile QA.
