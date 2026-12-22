@@ -152,3 +152,14 @@ Confirm a successful Actions run and live deployment; then add browser-level mob
 - The later legal-register commit and latest tracker/map commits still require their own validation run and Pages deployment confirmation. A newer Pages deployment was observed in progress; do not infer completion from an earlier run.
 - All 19 Ireland register records remain `source_collected`. No legal lesson is approved and Dublin/Shannon profiles remain researching.
 - Overall project estimate remains **12% provisional**. The authority map is a research artefact, not completion of the statutory legal foundation or qualified legal review.
+
+
+## Mobile screenshot defect — airport catalogue loading fallback — 22 December 2026
+
+- Reviewed the user-provided mobile screenshot: the airport selector remained on “Loading airport catalogue…” while the rest of the chat interface rendered.
+- Rechecked the current default-branch catalogue. It contains two airport records: Dublin Airport (IE-DUB) and Shannon Airport (IE-SNN), both correctly marked `researching`.
+- Updated the homepage catalogue loader to resolve the JSON path against the page base URL, impose an eight-second timeout, validate the returned airport array, and populate a clearly labelled built-in starter list if the network request fails or stalls.
+- The fallback preserves the truthful status: Dublin and Shannon are still researching, and no airport-specific rules are promoted as verified. It does not replace the live catalogue when that catalogue loads successfully.
+- Commit: `48a52a002e276bb1975d103a33e248fad961a251`.
+- The preceding Pages deployment for commit `e61263e8903a534774898b603b55a7c1535e5c01` completed successfully. The new fix still requires its own Actions validation, Pages deployment and a fresh mobile check. No claim is made that the screenshot defect is fixed on the live site until those checks complete.
+- Overall project completion remains **12% provisional**. This is a reliability correction, not completion of the legal foundation or an airport profile.
