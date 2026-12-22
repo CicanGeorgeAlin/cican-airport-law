@@ -457,6 +457,155 @@
       "reviewer": null,
       "review_notes": "Important for distinguishing the regulator from the air navigation service provider. Do not state that the IAA provides air traffic control; confirm the relevant commencement orders, statutory provisions and current AirNav Ireland institutional status.",
       "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-IAA-INSTITUTIONAL-ROLE-2026",
+      "title": "About the Irish Aviation Authority — regulator profile",
+      "issuer": "Irish Aviation Authority",
+      "source_type": "official institutional information",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.iaa.ie/about-us/about-the-irish-aviation-authority",
+      "legal_character": "Official regulator institutional description; not legislation.",
+      "territorial_scope": "Republic of Ireland, subject to statutory and EU competence boundaries.",
+      "personal_scope": "Regulated aviation entities and consumers within the IAA statutory remit.",
+      "subject_scope": "IAA describes itself as Ireland's single civil aviation regulator with safety, security and consumer-interest functions, including passenger rights and reduced-mobility assistance oversight.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Web page can change. Map each function to current enabling provisions before describing statutory powers.",
+      "current_text_status": "Official institutional profile inspected 2026-12-22.",
+      "pinpoint_provisions": [],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Use to discover functions only. It is not proof of any individual enforcement power or complaint outcome.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-AIRNAV-SERVICE-PROVIDER-2026",
+      "title": "AirNav Ireland overview — air navigation service provider",
+      "issuer": "AirNav Ireland",
+      "source_type": "official institutional information",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.airnav.ie/what-we-do/air-traffic-management/airnav-overview",
+      "legal_character": "Official service-provider description, read alongside Air Navigation and Transport Act 2022 and relevant EU/international instruments.",
+      "territorial_scope": "Irish-controlled airspace and stated delegated service areas; not limited to airport land.",
+      "personal_scope": "Air navigation service provision and aviation users/organisations interacting with those services.",
+      "subject_scope": "AirNav describes its primary function as providing air traffic management and related services, with controllers at Dublin, Cork and Shannon.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "AirNav was established in 2023 following transfer of air traffic management functions from the IAA; confirm statutory provisions and transfer instruments for detailed legal attribution.",
+      "current_text_status": "Official overview and 2024 annual report inspected; statutory allocation still requires provision-level review.",
+      "pinpoint_provisions": [
+        "Air Navigation and Transport Act 2022, section 14"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Keep distinct from the IAA regulator. Do not treat AirNav as airport operator or passenger-policing authority.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-DAA-DUBLIN-AIRPORT-OPERATOR-2026",
+      "title": "daa company profile — Dublin Airport management",
+      "issuer": "daa plc",
+      "source_type": "official operator information",
+      "legal_layer": "operational",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB"
+      ],
+      "official_url": "https://www.daa.ie/our-company/company-profile",
+      "legal_character": "Official company/operator description; not legislation or a source of independent coercive powers.",
+      "territorial_scope": "Dublin Airport for airport management; daa group also has international businesses.",
+      "personal_scope": "Airport users and commercial/operational partners as relevant to the specific service or rule.",
+      "subject_scope": "daa states its principal activities include operating and managing Dublin and Cork airports.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Corporate descriptions can change; confirm statutory identity and legal powers against State Airports Act 2004 and current corporate records.",
+      "current_text_status": "Official company profile inspected 2026-12-22.",
+      "pinpoint_provisions": [
+        "State Airports Act 2004, Part 2, sections 6 and 8"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Operator status does not mean every airport employee is a law-enforcement officer. Separate management functions, bye-law authority, authorised-officer powers, contractors and police powers.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-REVENUE-CUSTOMS-AIRPORTS-2026",
+      "title": "Revenue — customs appointed airports",
+      "issuer": "Revenue Commissioners",
+      "source_type": "official customs operational information",
+      "legal_layer": "operational",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.revenue.ie/en/customs/businesses/rules-reporting-aviation-marine/approved-arrival-departure/customs-appointed-airports.aspx",
+      "legal_character": "Official administrative information on customs airport appointments; read with the Customs Act 2015 and applicable EU customs law.",
+      "territorial_scope": "Republic of Ireland customs-appointed airports.",
+      "personal_scope": "Aircraft, passengers, crew, baggage, goods and operators as covered by relevant customs rules and appointment.",
+      "subject_scope": "Revenue lists Dublin, Cork and Shannon as Type I customs airports; the Type I category includes scheduled EU/non-EU flight activity and cargo.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Page published 2026-06-03; check for changes and appointment conditions before operational teaching.",
+      "current_text_status": "Current Revenue page inspected; lists Dublin and Shannon as Type I customs airports.",
+      "pinpoint_provisions": [
+        "Customs Act 2015, section 6"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Type I status does not answer which goods are allowed, what a traveller must declare, or what checks will occur. Do not infer individual passenger entitlements from airport category.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-GARDA-DUBLIN-AIRPORT-PRESENCE-2026",
+      "title": "Dublin Airport Garda Station — official station directory",
+      "issuer": "An Garda Síochána",
+      "source_type": "official policing contact information",
+      "legal_layer": "operational",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB"
+      ],
+      "official_url": "https://www.garda.ie/en/contact-us/station-directory/dublin-airport.html",
+      "legal_character": "Official police station directory/contact information; not a statement of the complete legal powers of Gardaí.",
+      "territorial_scope": "Dublin Airport Garda Station and its listed contact area.",
+      "personal_scope": "Members of the public seeking police assistance at Dublin Airport.",
+      "subject_scope": "Confirms a Garda station at Dublin Airport and provides public contact information.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Directory information can change; verify contact details before displaying operationally.",
+      "current_text_status": "Official Garda directory inspected 2026-12-22.",
+      "pinpoint_provisions": [],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Do not infer that every airport security worker is a Garda or that a station directory explains police powers. Police powers and safeguards need separate statutory/case-law mapping.",
+      "dependent_lesson_ids": []
     }
   ],
   "next_review_tasks": [
@@ -472,6 +621,11 @@
     "Review the revised State Airports Act 2004 section 15 and the complete 2014/2015 airport bye-laws; map each local rule to its airport and identify penal provisions separately.",
     "Review the Immigration Act 2004 and later amendments alongside EU free-movement law, other Irish immigration enactments, current official procedures and applicable safeguards.",
     "Check current Revenue customs-airport designations and the Union Customs Code before creating airport-specific customs lessons.",
-    "Map commencement orders and current responsibilities under the Air Navigation and Transport Act 2022, including the distinction between the IAA and AirNav Ireland."
+    "Map commencement orders and current responsibilities under the Air Navigation and Transport Act 2022, including the distinction between the IAA and AirNav Ireland.",
+    "Map IAA statutory functions to the current Aviation Regulation Act 2001 and later amendments, distinguishing safety/security regulation, consumer enforcement and airport economic regulation.",
+    "Map AirNav Ireland statutory functions and transfer of air traffic management functions from the IAA under the Air Navigation and Transport Act 2022 and commencement/transfer instruments.",
+    "Confirm current legal identity and statutory functions of daa/Dublin Airport Authority and Shannon Airport Authority under the State Airports Act 2004 as amended by the State Airports (Shannon Group) Act 2014.",
+    "Use Revenue's 3 June 2026 customs-appointed airport list as operational authority evidence: Dublin, Cork and Shannon are Type I; do not infer passenger allowances or customs outcomes from airport classification.",
+    "Map Garda airport presence separately from statutory policing powers, authorised airport officers and private security functions."
   ]
 }
