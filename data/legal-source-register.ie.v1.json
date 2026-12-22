@@ -5,8 +5,13 @@
   "date_checked": "2026-12-22",
   "status": "research_seed_review_required",
   "notice": "This is a research register, not a legal opinion or a set of approved teaching conclusions. Inclusion means an official source lead was located and basic metadata inspected. It does not certify current consolidated status, complete amendment history, interpretation or applicability to a particular fact pattern.",
-  "jurisdictions": ["IE"],
-  "airport_ids": ["IE-DUB", "IE-SNN"],
+  "jurisdictions": [
+    "IE"
+  ],
+  "airport_ids": [
+    "IE-DUB",
+    "IE-SNN"
+  ],
   "records": [
     {
       "id": "IE-ACT-AVIATION-REGULATION-2001",
@@ -15,7 +20,9 @@
       "instrument_number": "No. 1 of 2001",
       "source_type": "Act",
       "legal_layer": "national",
-      "jurisdiction_ids": ["IE"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
       "airport_ids": [],
       "official_url": "https://www.irishstatutebook.ie/eli/isbc/2001_1.html",
       "legal_character": "Primary national legislation; provisions have been amended and affected by later legislation and instruments.",
@@ -40,8 +47,13 @@
       "instrument_number": "CELEX 32004R0261",
       "source_type": "EU regulation",
       "legal_layer": "regional",
-      "jurisdiction_ids": ["IE"],
-      "airport_ids": ["IE-DUB", "IE-SNN"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2004/261/oj/eng",
       "legal_character": "EU regulation; directly applicable in its field and subject to its own territorial, carrier and event-specific scope.",
       "territorial_scope": "Must be determined under Article 3 and related provisions for the actual flight and carrier.",
@@ -51,7 +63,9 @@
       "end_date": null,
       "amendment_history": "The original Official Journal act was located. A safe, date-valid consolidated text and complete amendment history have not yet been confirmed for this register.",
       "current_text_status": "Original official act located; current consolidated status and amendments require review.",
-      "pinpoint_provisions": ["Articles 1-3 (subject matter, definitions and scope)"],
+      "pinpoint_provisions": [
+        "Articles 1-3 (subject matter, definitions and scope)"
+      ],
       "date_checked": "2026-12-22",
       "verification_status": "source_collected",
       "reviewer": null,
@@ -65,8 +79,13 @@
       "instrument_number": "CELEX 32006R1107",
       "source_type": "EU regulation",
       "legal_layer": "regional",
-      "jurisdiction_ids": ["IE"],
-      "airport_ids": ["IE-DUB", "IE-SNN"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
       "official_url": "https://eur-lex.europa.eu/eli/reg/2006/1107/oj",
       "legal_character": "EU regulation; directly applicable within its defined scope, subject to its provisions and exceptions.",
       "territorial_scope": "Article 1(2) covers relevant commercial passenger air services departing from, transiting through or arriving at an airport in a Member State to which the Treaties apply; Article 1(3) provides a defined third-country departure extension.",
@@ -76,7 +95,9 @@
       "end_date": null,
       "amendment_history": "EUR-Lex indicates the act has been changed and lists a corrigendum. Current consolidated text and all later effects must be confirmed before lesson publication.",
       "current_text_status": "Official act and Article 1 scope inspected; current consolidated status requires review.",
-      "pinpoint_provisions": ["Article 1 (purpose and scope)"],
+      "pinpoint_provisions": [
+        "Article 1 (purpose and scope)"
+      ],
       "date_checked": "2026-12-22",
       "verification_status": "source_collected",
       "reviewer": null,
@@ -90,8 +111,12 @@
       "instrument_number": "S.I. No. 618/2014",
       "source_type": "statutory instrument / airport bye-laws",
       "legal_layer": "airport",
-      "jurisdiction_ids": ["IE"],
-      "airport_ids": ["IE-DUB"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB"
+      ],
       "official_url": "https://www.irishstatutebook.ie/eli/2014/si/618/made/en/print",
       "legal_character": "Airport bye-laws made under section 15 of the State Airports Act 2004, as amended; local statutory rules, not a nationwide airport code.",
       "territorial_scope": "Regulation 2 states that these bye-laws apply to Cork Airport and Dublin Airport.",
@@ -101,7 +126,11 @@
       "end_date": null,
       "amendment_history": "Original official eISB instrument located. Current amendment/revocation status and any later instruments affecting it have not yet been fully checked.",
       "current_text_status": "Official made text inspected for title, enabling power and Regulation 2 application; current status not confirmed.",
-      "pinpoint_provisions": ["Regulation 1 (citation)", "Regulation 2 (application)", "Regulation 3 (definitions)"],
+      "pinpoint_provisions": [
+        "Regulation 1 (citation)",
+        "Regulation 2 (application)",
+        "Regulation 3 (definitions)"
+      ],
       "date_checked": "2026-12-22",
       "verification_status": "source_collected",
       "reviewer": null,
@@ -115,8 +144,12 @@
       "instrument_number": "S.I. No. 69/2015",
       "source_type": "statutory instrument / airport bye-laws",
       "legal_layer": "airport",
-      "jurisdiction_ids": ["IE"],
-      "airport_ids": ["IE-SNN"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-SNN"
+      ],
       "official_url": "https://www.irishstatutebook.ie/eli/2015/si/69/made/en/print",
       "legal_character": "Airport bye-laws made under section 15 of the State Airports Act 2004, as amended; local statutory rules specific to Shannon Airport.",
       "territorial_scope": "Regulation 2 states that these bye-laws apply to Shannon Airport.",
@@ -126,7 +159,11 @@
       "end_date": null,
       "amendment_history": "Original official eISB instrument located. Current amendment/revocation status and any later instruments affecting it have not yet been fully checked.",
       "current_text_status": "Official made text inspected for title, enabling power and Regulation 2 application; current status not confirmed.",
-      "pinpoint_provisions": ["Regulation 1 (citation)", "Regulation 2 (application)", "Regulation 3 (definitions)"],
+      "pinpoint_provisions": [
+        "Regulation 1 (citation)",
+        "Regulation 2 (application)",
+        "Regulation 3 (definitions)"
+      ],
       "date_checked": "2026-12-22",
       "verification_status": "source_collected",
       "reviewer": null,
@@ -139,8 +176,13 @@
       "issuer": "Irish Aviation Authority",
       "source_type": "official regulator information",
       "legal_layer": "national",
-      "jurisdiction_ids": ["IE"],
-      "airport_ids": ["IE-DUB", "IE-SNN"],
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
       "official_url": "https://www.iaa.ie/about-us/about-the-irish-aviation-authority",
       "legal_character": "Official institutional description; not itself legislation and not a substitute for the statutory provisions defining functions.",
       "territorial_scope": "Ireland, subject to the statutory and EU framework governing each stated function.",
@@ -156,6 +198,132 @@
       "reviewer": null,
       "review_notes": "Use as an authority-discovery lead only. Verify each legal power, complaint route and enforcement role against legislation and current official procedures.",
       "dependent_lesson_ids": []
+    },
+    {
+      "id": "EU-REG-300-2008",
+      "title": "Regulation (EC) No 300/2008 on common rules in the field of civil aviation security",
+      "issuer": "European Parliament and Council",
+      "instrument_number": "CELEX 32008R0300",
+      "source_type": "EU regulation",
+      "legal_layer": "regional",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg/2008/300/oj/eng",
+      "legal_character": "EU regulation; directly applicable in its field, with defined scope and provisions.",
+      "territorial_scope": "Article 2 applies to civil airports or parts of airports in Member State territory not exclusively used for military purposes, and specified operators/entities.",
+      "personal_scope": "Airport operators, air carriers and other entities specified in Article 2; provision-specific roles must be checked.",
+      "subject_scope": "Common rules and basic standards for civil aviation security and compliance monitoring.",
+      "commencement_date": "2008-04-29",
+      "end_date": null,
+      "amendment_history": "EUR-Lex current-version page identified a consolidated version dated 2026-08-02 and lists amendments including Commission Regulation (EU) 2026/247. Recheck EUR-Lex before publication because consolidated texts can change.",
+      "current_text_status": "EUR-Lex indicates in force; consolidated version dated 2026-08-02 inspected at discovery stage. Authentic Official Journal acts remain authoritative.",
+      "pinpoint_provisions": [
+        "Articles 1-2 (objectives and scope)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Useful umbrella source for EU civil aviation security. Passenger screening details and exceptions must be taken from the applicable current implementing measures, not inferred from Article 2 alone.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "EU-REG-IMPL-2015-1998",
+      "title": "Commission Implementing Regulation (EU) 2015/1998 laying down detailed measures for the implementation of the common basic standards on aviation security",
+      "issuer": "European Commission",
+      "instrument_number": "CELEX 32015R1998",
+      "source_type": "EU implementing regulation",
+      "legal_layer": "regional",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://eur-lex.europa.eu/eli/reg_impl/2015/1998/oj",
+      "legal_character": "EU implementing regulation; binding in its entirety and directly applicable within its legal scope.",
+      "territorial_scope": "EU civil aviation security framework; precise applicability and any national measures must be checked against the basic act and current text.",
+      "personal_scope": "Authorities, airport operators, air carriers and entities responsible under the applicable national civil aviation security programme, as relevant to each provision.",
+      "subject_scope": "Detailed measures implementing common basic standards for safeguarding civil aviation against unlawful interference.",
+      "commencement_date": "2015-11-15",
+      "end_date": null,
+      "amendment_history": "EUR-Lex page indicates the act has been changed and lists current consolidated versions, with 01/10/2026 shown as the current version at time of lookup. The text is affected by multiple implementing amendments, including Regulation (EU) 2026/449.",
+      "current_text_status": "EUR-Lex identifies the act as in force and shows a consolidated version dated 01/10/2026; recheck current version and relevant annex provisions before teaching.",
+      "pinpoint_provisions": [
+        "Article 1 (detailed measures)",
+        "Article 3 (entry into force and application)",
+        "Annex, Chapter 4 (passengers and cabin baggage) — exact current provisions require controlled review"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Security annexes may contain sensitive operational detail. Public teaching should stay at a safe, high-level passenger explanation and must not expose restricted procedures or vulnerabilities. The EUR-Lex consolidated text is a documentation tool; authentic Official Journal acts are authoritative.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-ISD-BORDER-ENTRY-GUIDANCE-NON-EU",
+      "title": "Entry for non-EU, non-EEA, non-Swiss and non-UK nationals",
+      "issuer": "Immigration Service Delivery, Department of Justice",
+      "source_type": "official operational guidance",
+      "legal_layer": "operational",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.irishimmigration.ie/at-the-border/entry-for-non-eu-non-eea-non-swiss-and-non-uk-nationals/",
+      "legal_character": "Official government guidance; not legislation and not a substitute for the Immigration Act framework or an immigration officer's statutory decision.",
+      "territorial_scope": "Entry to the State by air or sea for the group described on the page.",
+      "personal_scope": "Non-EU, non-EEA, non-Swiss and non-UK nationals arriving by air or sea from outside the State, as described by the page.",
+      "subject_scope": "Presentation to an immigration officer and examples of documents that may be requested to explain the purpose of stay.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Web guidance is changeable; check the current page and underlying legislation at each review.",
+      "current_text_status": "Current official guidance page located; exact page version and legal basis require review before using in a legal lesson.",
+      "pinpoint_provisions": [],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "This guidance must not be generalized to EU/EEA/Swiss/UK nationals or to every transit scenario. It says a valid visa does not guarantee admission. Distinguish arrival from outside the State, transit, and the person's nationality/status. The underlying law and exceptions are not yet mapped.",
+      "dependent_lesson_ids": []
+    },
+    {
+      "id": "IE-DPC-GDPR-RIGHTS-GUIDANCE",
+      "title": "Your Rights under the GDPR",
+      "issuer": "Data Protection Commission",
+      "source_type": "official regulator guidance",
+      "legal_layer": "national",
+      "jurisdiction_ids": [
+        "IE"
+      ],
+      "airport_ids": [
+        "IE-DUB",
+        "IE-SNN"
+      ],
+      "official_url": "https://www.dataprotection.ie/en/individuals/rights-individuals-under-general-data-protection-regulation",
+      "legal_character": "Official regulator explanation of GDPR rights; guidance is not itself the legislative text.",
+      "territorial_scope": "GDPR territorial scope must be assessed under Article 3; this page explains rights administered in Ireland.",
+      "personal_scope": "Individuals whose personal data is processed within GDPR scope; individual rights and limitations depend on the relevant provisions and facts.",
+      "subject_scope": "Individual data-protection rights and lawful bases for processing, including access and rectification.",
+      "commencement_date": null,
+      "end_date": null,
+      "amendment_history": "Check current GDPR text, Irish Data Protection Act 2018 and current regulator guidance before legal teaching.",
+      "current_text_status": "Official DPC guidance page located; underlying legislative provisions and airport-specific data processing examples not yet reviewed.",
+      "pinpoint_provisions": [
+        "GDPR Articles 3, 5, 6, 12-22 (topic leads only; applicability and exceptions require review)"
+      ],
+      "date_checked": "2026-12-22",
+      "verification_status": "source_collected",
+      "reviewer": null,
+      "review_notes": "Do not imply that every CCTV, body-scanner, biometric or border-data processing operation has the same controller, legal basis or rights response. Map each processing activity and applicable law before a scenario is published.",
+      "dependent_lesson_ids": []
     }
   ],
   "next_review_tasks": [
@@ -164,6 +332,9 @@
     "Verify the current consolidated text, amendments, exceptions and enforcement framework for Regulation (EC) No 1107/2006.",
     "Check the current amendment, revocation and commencement status of S.I. No. 618/2014 and S.I. No. 69/2015.",
     "Map the statutory functions of the IAA and the current competent/enforcement bodies for each passenger-rights topic.",
-    "Add primary sources for aviation security, customs, immigration, policing, equality, data protection and consumer protection only after topic-specific scope research."
+    "Add primary sources for aviation security, customs, immigration, policing, equality, data protection and consumer protection only after topic-specific scope research.",
+    "Review the current consolidated versions and relevant provisions of Regulations (EC) No 300/2008 and (EU) 2015/1998; preserve security-sensitive detail and do not publish restricted operational procedures.",
+    "Map Irish immigration legislation and official border procedures separately for EU/EEA/Swiss/UK nationals, other nationals, arrivals and transit; do not turn guidance into law.",
+    "Review GDPR and Data Protection Act 2018 provisions alongside DPC guidance, then map specific airport data-processing contexts before creating scenarios."
   ]
 }
